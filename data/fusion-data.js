@@ -14,13 +14,25 @@
  */
 
 const FUSION_DATA = {
-  lastUpdated: "2026-10-27",
-  dataDisclaimer: "Data compiled from public sources. Projected dates are targets, not guarantees. Private company claims may not be independently verified. Funding figures are best-available estimates and may not reflect latest rounds. Last comprehensive fact-check: October 2026.",
+  lastUpdated: "2026-12-26",
+  dataDisclaimer: "Data compiled from public sources. Projected dates are targets, not guarantees. Private company claims may not be independently verified. Funding figures are best-available estimates and may not reflect latest rounds. Last comprehensive fact-check: October 2026; developments refreshed December 2026.",
 
   // ============================================================
   // CHANGELOG — recent refreshes (most recent first; rendered as "What's New")
   // ============================================================
   changelog: [
+    {
+      date: "2026-12-26",
+      title: "December 2026 refresh: long-pulse records, policy catches up",
+      summary: "Covers late October to 26 December 2026. Two long-pulse tokamak records fell in December, Europe and Japan put fusion policy on a formal footing, and TAE's merger closed two days before its deadline. No device has yet produced net electricity, and SPARC's magnet count has not been publicly updated since September.",
+      highlights: [
+        "Long-pulse records: France's WEST held a plasma for 2,322 s with a record 4.6 GJ injected (Dec 10); China's privately built HH70 then reported 19,835 s, about 5.5 hours (Dec 11, company-reported, at a very low 18.7 kA plasma current). Neither is close to fusion-relevant performance",
+        "ITER installed its seventh of nine sector modules (Nov 25–26), still ~6 months ahead of Baseline 2024; the last two are targeted for spring 2027. First plasma remains 2034",
+        "Policy: the EU published its first fusion strategy (Dec 2; €150M partnership to 2027, two pilot facilities that Member States and industry would have to finance); Japan passed a Fusion Energy Promotion Act (Dec 11); South Korea cleared a KRW 1.48T programme for 2027–36. US funding is on another stopgap to Mar 19 2027 and the NRC rule is still not final",
+        "Companies: TAE and Trump Media closed their merger (Dec 16) with no Da Vinci site named; SHINE raised $317M ($187M equity, $130M debt); Zap met two DOE plasma milestones (2.4 GPa in FuZE-3); Pacific Fusion got a New Mexico tritium licence; Inertia's Thunderwall laser passed design review, with completion targeted for 2029",
+        "Still unreported: CFS's end-2026 target for all 18 SPARC magnets, KSTAR's 300-second goal, Wendelstein 7-X's autumn campaign results and completion of Marvel's ATLAS building. JT-60SA's restart has moved to early 2027"
+      ]
+    },
     {
       date: "2026-10-27",
       title: "October 2026 refresh: record money, softer timelines",
@@ -95,13 +107,14 @@ const FUSION_DATA = {
       founded: 2007,
       funding: "$22B+ ITER budget (EUR 5B overrun announced Jul 2024; US DOE estimates ~$65B total including in-kind, disputed by ITER)",
       status: "Under Construction (Baseline 2024 revision)",
-      progress: { stage: 2, pct: 50, note: "6 of 9 vacuum vessel sector modules placed in the pit (Jul 2026, ~6 months ahead of Baseline 2024 schedule); 3 sectors lowered onto final gravity supports, enough to begin vessel welding preparations; final module now targeted mid-2027 (was Dec 2027); all magnets manufactured, US central-solenoid scope complete (Apr 2026)" },
+      progress: { stage: 2, pct: 53, note: "7 of 9 vacuum vessel sector modules in the pit (seventh installed Nov 25–26 2026, ~6 months ahead of Baseline 2024 schedule); ninth and last vessel sector delivered Oct 2026; final two modules targeted for spring 2027 (was Dec 2027); all magnets manufactured, US central-solenoid scope complete (Apr 2026)" },
       milestones: [
         { year: 2020, event: "Assembly phase began", achieved: true },
         { year: 2021, event: "Cryostat base installed", achieved: true },
         { year: 2025, event: "All superconducting magnets completed (world's largest pulsed magnet system)", achieved: true },
         { year: 2026, event: "US delivery of the central solenoid completed (Apr); Magnet Cold Test Facility began operation; 38th ITER Council (Jun) noted progress against Baseline 2024 with no new cost or schedule figures; French regulator agreed to exclude the vacuum vessel from Pressure Equipment Directive rules, expected to help schedule and cost", achieved: true, note: "Stacking of the sixth CS module in the pit was 'tentatively March 2026' per ITER (Nov 2025) but no dated confirmation has been published — treat as unconfirmed" },
-        { year: 2026, event: "Sixth of nine vacuum vessel sector modules installed in the pit (Jul 29) — two-thirds of the tokamak core in place, ~6 months ahead of schedule; sectors 6 and 5 lowered onto final gravity supports (May, Aug)", achieved: true, note: "Sector module 9 sub-assembly due end-Nov with pit transfer early Dec 2026 — on the critical path. Final-module target advanced from Dec 2027 to mid-2027" },
+        { year: 2026, event: "Sixth of nine vacuum vessel sector modules installed in the pit (Jul 29) — two-thirds of the tokamak core in place, ~6 months ahead of schedule; sectors 6 and 5 lowered onto final gravity supports (May, Aug)", achieved: true, note: "Final-module target advanced from Dec 2027 to mid-2027 at this point; since advanced again to spring 2027" },
+        { year: 2026, event: "Seventh of nine sector modules installed (Nov 25–26), the first slotted between two modules already in place, with ~5 cm clearance; 280° of the torus now in the pit. 39th ITER Council (Nov 18–19) noted continued progress ahead of the Baseline 2024 schedule", achieved: true, note: "Remaining two modules are targets: 'early spring 2027' per ITER, Q2 2027 per NEI. 'Ahead' is relative to the already-delayed 2024 baseline; first plasma is still 2034" },
         { year: 2025, event: "First plasma (original target)", achieved: false, note: "Delayed by ~9 years" },
         { year: 2034, event: "First plasma - deuterium only (Baseline 2024 target)", achieved: false, confidence: "low", note: "Revised Jul 2024; on track vs new baseline per Nov 2025 ITER Council" },
         { year: 2036, event: "Full plasma current operation (Baseline 2024)", achieved: false, confidence: "low" },
@@ -117,13 +130,13 @@ const FUSION_DATA = {
       uncertainties: [
         "Cost has escalated from original ~$5B to $22B+ (ITER budget) or ~$65B (DOE total estimate)",
         "Baseline 2024 represents a ~9-year delay from original first plasma target",
-        "6 of 9 sector modules are in the pit but only 3 sit on final supports; vacuum vessel welding and the full in-pit magnet integration are still ahead",
+        "7 of 9 sector modules are in the pit, but vacuum vessel welding and the full in-pit magnet integration are still ahead",
         "Being 'ahead of schedule' is measured against the already-delayed Baseline 2024, not the original plan",
-        "US FY2027 funding for ITER remains unresolved; a $10B 'American Leadership in Fusion Act' (Sep 2026) is proposed but not enacted and does not mention ITER",
+        "US FY2027 funding for ITER remains unresolved (stopgap funding runs to Mar 19 2027); a $10B 'American Leadership in Fusion Act' (Sep 2026) is proposed but not enacted and does not mention ITER",
         "Management and governance complexity across 35 nations",
         "Whether design will achieve Q=10 as planned"
       ],
-      sources: ["iter.org (Jul 29 2026, sixth sector module; Jul 6 2026, 38th Council)", "ANS Nuclear Newswire (Sep 9 2026, assembly progress)", "World Nuclear News (Aug 2026, core assembly)", "US ITER / ORNL (central solenoid completion)", "ITER Baseline 2024 announcement (Jul 2024)", "US CRS Report R48362", "ITER Council Nov 2025 report"]
+      sources: ["iter.org (Nov 27 2026, seventh sector module; Nov 2026, 39th Council)", "Nuclear Engineering International (Dec 1 2026, seventh module)", "iter.org (Jul 29 2026, sixth sector module; Jul 6 2026, 38th Council)", "ANS Nuclear Newswire (Sep 9 2026, assembly progress)", "World Nuclear News (Aug 2026, core assembly)", "US ITER / ORNL (central solenoid completion)", "ITER Baseline 2024 announcement (Jul 2024)", "US CRS Report R48362", "ITER Council Nov 2025 report"]
     },
     {
       id: "cfs",
@@ -136,7 +149,7 @@ const FUSION_DATA = {
       founded: 2018,
       funding: "~$4B total (incl. $1.8B Series B, $863M Series B2 Aug 2025, and a ~$1B round Jul 2026 from pension/sovereign/infrastructure investors incl. Hyundai Motor Group; valuation undisclosed; earlier investors include Nvidia, Google, Temasek, Equinor)",
       status: "SPARC ~80% assembled; 8 of 18 TF magnets installed (Sep 2026), all 18 likely ~Q1 2027; first plasma expected H2 2027, Q>1 2028 (editorial)",
-      progress: { stage: 2, pct: 90, note: "SPARC ~80% assembled (CFS, Jul 2026); 8 of 18 TF magnets installed as of late Sep 2026 (the Jul 2026 'all 18 by end of summer' target slipped; CFS now says end-2026, demonstrated pace points to ~Q1 2027); CFS targets first plasma and Q>1 in 2027 — editorial view: first plasma H2 2027, Q>1 2028; ~$1B raised Jul 2026 (total ~$4B)" },
+      progress: { stage: 2, pct: 90, note: "SPARC ~80% assembled (CFS, Jul 2026); 8 of 18 TF magnets installed as of late Sep 2026 (the Jul 2026 'all 18 by end of summer' target slipped; CFS now says end-2026, demonstrated pace points to ~Q1 2027); no newer magnet count found as of late Dec 2026; CFS targets first plasma and Q>1 in 2027 — editorial view: first plasma H2 2027, Q>1 2028; ~$1B raised Jul 2026 (total ~$4B)" },
       milestones: [
         { year: 2021, event: "Demonstrated 20T HTS magnet (world record for fusion-class)", achieved: true },
         { year: 2023, event: "Broke ground on SPARC facility in Devens, MA", achieved: true },
@@ -145,7 +158,7 @@ const FUSION_DATA = {
         { year: 2026, event: "Second vacuum vessel half arrived (May), completing tokamak structure; ENI signed ~$1B early-power offtake agreement (May)", achieved: true, note: "First of 18 TF magnets installed Jan 2026" },
         { year: 2026, event: "Published 5 peer-reviewed papers establishing the ARC physics basis (Jun): ~1.13 GW fusion power (range 0.9-1.3 GW), 400 MW net to grid, fully-immersed FLiBe liquid blanket with a modeled tritium breeding ratio (TBR) of 1.08", achieved: true, note: "TBR is from neutronics modeling, not measured; ~8% margin above self-sufficiency. Sorbom: ARC designed to work even 'on the wrong side of all the uncertainties'" },
         { year: 2026, event: "~$1B equity round (Jul) from pension, sovereign and infrastructure investors — total raised ~$4B; Hyundai Motor Group joined (Sep); named first international partner in UKAEA's £220M LIBRTI tritium-breeding programme (Jul); record ~10,000 km REBCO tape order with Fujikura for ARC magnets (Sep)", achieved: true, note: "Jul 2026 funds cover ARC site preparation but not full construction; no Chesterfield site plan or building permit filed as of Jul 2026 per county records" },
-        { year: 2026, event: "All 18 TF magnets installed by end of 2026 (CFS target, revised from 'end of summer' after reporting 8 of 18 in late Sep)", achieved: false, confidence: "low", note: "Editorial: the demonstrated pace (1 → 2 → 8 between Jan and Sep 2026, ~1.3/month since May) implies ~Q1 2027 for the last coil; the end-2026 date comes from CFS's own Sep 2026 update (X post), not independently confirmed" },
+        { year: 2026, event: "All 18 TF magnets installed by end of 2026 (CFS target, revised from 'end of summer' after reporting 8 of 18 in late Sep)", achieved: false, confidence: "low", note: "Editorial: the demonstrated pace (1 → 2 → 8 between Jan and Sep 2026, ~1.3/month since May) implies ~Q1 2027 for the last coil; the end-2026 date comes from CFS's own Sep 2026 update (X post), not independently confirmed. No completion announcement or updated count found as of Dec 26 2026" },
         { year: "Q1 2027", event: "All 18 TF magnets installed (editorial estimate from demonstrated installation rate)", achieved: false, confidence: "medium", note: "A slip of a few months on first-of-a-kind HTS magnet installation is unremarkable; central solenoid and PF coil installation counts are not published" },
         { year: 2026, event: "Selected to lead a 10-organisation DOE Genesis Mission Phase II team building an AI digital twin / operations co-pilot for SPARC (Oct); $85M Letter of Intent with US Dept of Commerce CHIPS R&D Office for fusion-ready semiconductors, with Commerce taking a minority non-voting equity stake (Oct)", achieved: true, note: "LOI, not a final award; equity stake size undisclosed" },
         { year: "H2 2027", event: "SPARC first plasma (CFS target: 2027; slipped from 2025 → 2026 → 2027)", achieved: false, confidence: "medium", note: "Editorial: with TF magnet installation likely finishing ~Q1 2027, vessel closure, cryostat, cooldown to 20 K and magnet/integrated commissioning leave little room for first plasma before H2 2027" },
@@ -171,7 +184,7 @@ const FUSION_DATA = {
         "~$4B raised is still short of a full ARC build; Jul 2026 round covers site prep only",
         "Net electricity generation has not been demonstrated by any fusion device"
       ],
-      sources: ["cfs.energy (Jul–Oct 2026 releases: LIBRTI, Hyundai, Genesis Mission)", "TechCrunch (Oct 23 2026, $85M CHIPS LOI)", "Richmond BizSense (Jul 30 2026, $1B raise + Chesterfield permits)", "Khaleej Times (Sep 30 2026, Fujikura tape order)", "CFS on X (Sep 2026, 8/18 TF magnets)", "CFS ARC physics papers (5, peer-reviewed, Jun 2026)", "IEEE Spectrum (Jun 2026, ARC)", "Fortune (Jan 2026)", "CPG/Click Oil & Gas (May 2026, vessel + ENI deal)", "MIT News (Mar 2024)", "DOE milestone validation"]
+      sources: ["The Fusion Report (Nov 13 2026, Mumgaard interview: SPARC ~80% complete, start in 2027)", "cfs.energy (Jul–Oct 2026 releases: LIBRTI, Hyundai, Genesis Mission)", "TechCrunch (Oct 23 2026, $85M CHIPS LOI)", "Richmond BizSense (Jul 30 2026, $1B raise + Chesterfield permits)", "Khaleej Times (Sep 30 2026, Fujikura tape order)", "CFS on X (Sep 2026, 8/18 TF magnets)", "CFS ARC physics papers (5, peer-reviewed, Jun 2026)", "IEEE Spectrum (Jun 2026, ARC)", "Fortune (Jan 2026)", "CPG/Click Oil & Gas (May 2026, vessel + ENI deal)", "MIT News (Mar 2024)", "DOE milestone validation"]
     },
     {
       id: "helion",
@@ -203,6 +216,7 @@ const FUSION_DATA = {
         targetPower: "50+ MW (Orion commercial plant)"
       },
       uncertainties: [
+        "No Polaris electricity result or revised Orion date found in Nov–Dec 2026 coverage",
         "D-He3 fuel cycle requires much higher temperatures than D-T; 150M°C is ~75% of estimated requirement",
         "No fusion device has demonstrated net electricity generation",
         "He-3 availability is extremely limited unless bred from D-D reactions",
@@ -222,9 +236,9 @@ const FUSION_DATA = {
       approach: "Beam-driven FRC targeting p-B11 (proton-boron) aneutronic fusion",
       description: "One of the oldest private fusion companies. Skipped Copernicus (Nov 2025), leapfrogging from Norman directly to Da Vinci, a 50 MWe prototype power plant. Announced $6B merger with Trump Media & Technology Group (Dec 2025).",
       founded: 1998,
-      funding: "$1.3B+ private capital raised (incl. $150M Jun 2025 from Chevron, Google, NEA); TMTG merger valued at $6B+ (Dec 2025); TMTG has advanced $200M under a convertible note, with a further $100M available on S-4 filing (Sep 2026)",
-      status: "Norman operational; Da Vinci key designs complete, site not yet selected; TMTG merger pending (S-4 filed Sep 30 2026, must close by Dec 18 2026)",
-      progress: { stage: 3, pct: 50, note: "Norman exceeded expectations; Copernicus skipped; Da Vinci 'key designs complete' (Aug 2026) but no site announced as of late Oct 2026 and 'construction later in 2026' is at risk; TMTG merger not yet closed" },
+      funding: "$1.3B+ private capital raised (incl. $150M Jun 2025 from Chevron, Google, NEA); TMTG merger valued at $6B+ (Dec 2025); merger closed Dec 16 2026; TMTG agreed to provide up to $300M in cash ahead of closing",
+      status: "Merged with Trump Media (closed Dec 16 2026; Nasdaq: DJT); Norman/Norm being upgraded toward 100M °C in 2027; Da Vinci key designs complete, site not yet announced",
+      progress: { stage: 3, pct: 50, note: "Norman exceeded expectations; Copernicus skipped; Da Vinci 'key designs complete' (Aug 2026) but no site announced as of late Dec 2026, so the 2026 construction-start target was not met on public evidence; 'Norm' upgrade targets 100M °C in 2027; TMTG merger closed Dec 16 2026" },
       milestones: [
         { year: 2015, event: "C-2U sustained FRC for 5+ ms", achieved: true },
         { year: 2017, event: "Norman (C-2W) achieved stable FRC plasmas at 50M+ °C", achieved: true },
@@ -232,8 +246,9 @@ const FUSION_DATA = {
         { year: 2025, event: "Copernicus cancelled — Norman performance exceeded expectations, leapfrogging to Da Vinci (Nov)", achieved: true, note: "Roadmap shortened by one generation" },
         { year: 2025, event: "$150M funding round (Jun); TMTG merger announced at $6B+ (Dec)", achieved: true },
         { year: 2026, event: "Helium-3 supply and commercialisation option agreement with Black Moon Energy, a lunar He-3 startup (Aug); Form S-4 for the TMTG all-stock merger filed with the SEC (Sep 30) — not yet effective", achieved: true, note: "He-3 deal has no quantities or pricing; Black Moon targets a first robotic lunar mission 'within five years'. TAE's own p-B11 roadmap does not need He-3" },
-        { year: "2026", event: "TMTG merger close targeted 'late 2026' (slipped from mid-2026 → Q4 2026); either party may terminate if not closed by Dec 18 2026", achieved: false, confidence: "medium", note: "Remaining conditions: S-4 effectiveness, shareholder consents, exchange listing. TMTG (NASDAQ: DJT) hit a record intraday low of $6.29 on Oct 20 2026, ~$1.8B market cap — well below the $6B headline merger value" },
-        { year: "2026", event: "Da Vinci site selection and construction commencement (target) — site still unannounced as of late Oct 2026 (AL, OH, TX under study)", achieved: false, confidence: "low", note: "At risk of slipping into 2027" },
+        { year: 2026, event: "TMTG all-stock merger closed (Dec 16), two days before the termination deadline, after ~98.8% of votes cast by TMTG shareholders approved it (Dec 14); Kevin McGurn and TAE's Michl Binderbauer are co-CEOs, ticker stays DJT", achieved: true, note: "Slipped twice from mid-2026. The board is reviewing a spin-off or sale of the media business; the closing release names no plant site or funding plan for Da Vinci" },
+        { year: 2027, event: "Upgraded 'Norm' device reaches 100M °C at fusion-relevant density and confinement (target; previously ~70M °C)", achieved: false, confidence: "medium", note: "Announced Nov 2026, 'subject to installation and testing'" },
+        { year: "2026", event: "Da Vinci site selection and construction commencement (target) — site still unannounced as of late Dec 2026 (AL, OH, TX were under study)", achieved: false, confidence: "low", note: "No announcement found by Dec 26 2026; effectively slipped into 2027" },
         { year: 2031, event: "Da Vinci first power to grid (target, 50 MWe)", achieved: false, confidence: "low" },
         { year: "2030s", event: "Commercial p-B11 fusion power", achieved: false, confidence: "very low" }
       ],
@@ -248,11 +263,11 @@ const FUSION_DATA = {
         "Cross-section for p-B11 is much lower than D-T",
         "No FRC device has achieved net energy gain",
         "Bremsstrahlung radiation losses are severe at required temperatures",
-        "TMTG merger introduces unusual corporate structure; close has slipped twice and faces a Dec 18 2026 termination deadline; the acquirer's market cap (~$1.8B, Oct 2026) is far below the $6B headline value, so the stock consideration is worth much less than announced",
+        "TMTG merger introduces unusual corporate structure; it closed Dec 16 2026 after slipping twice; the acquirer's market cap (~$1.8B, Oct 2026) was far below the $6B headline value before closing, so the stock consideration was worth much less than announced",
         "Da Vinci 2031 grid target is highly ambitious given current plasma temperatures are ~7.5% of p-B11 requirement; site selection has not happened despite a 2026 construction-start target",
         "No new Norman physics results published in 2026"
       ],
-      sources: ["SEC Form S-4 (TMTG/TAE, Sep 30 2026)", "tae.com (Aug 2026 Da Vinci and Black Moon releases)", "Forbes (Oct 20 2026, DJT record low)", "StreetInsider (S-4 filing)", "tae.com (Nov 2025 roadmap update)", "TMTG/TAE joint statement (Jun 10 2026, SEC Form 425)", "CNBC (Dec 2025 TMTG merger)", "Nature Physics publications"]
+      sources: ["SEC 8-K Ex. 99.1 (TMTG, Dec 14 and Dec 16 2026, approval and closing)", "The Fusion Report (Nov 20 2026, Norm upgrade)", "SEC Form S-4 (TMTG/TAE, Sep 30 2026)", "tae.com (Aug 2026 Da Vinci and Black Moon releases)", "Forbes (Oct 20 2026, DJT record low)", "StreetInsider (S-4 filing)", "tae.com (Nov 2025 roadmap update)", "TMTG/TAE joint statement (Jun 10 2026, SEC Form 425)", "CNBC (Dec 2025 TMTG merger)", "Nature Physics publications"]
     },
     {
       id: "tokamak_energy",
@@ -300,7 +315,7 @@ const FUSION_DATA = {
       approach: "Magnetized target fusion using liquid metal compression",
       description: "Uses pneumatic pistons to compress a liquid metal liner around magnetized plasma. LM26 achieved first plasma (Feb 2025), first compression (Apr 2025), and a claimed ~1 keV electron temperature under compression (Oct 2026, submitted for peer review). Listed on Nasdaq (GFUZ) in Jul 2026 via SVAC reverse merger. Lawson-equivalent milestones targeted 2028; first-of-a-kind plant 'around 2035'.",
       founded: 2002,
-      funding: "$300M+ private capital; SVAC reverse merger closed Jul 10 2026 (Nasdaq: GFUZ) with ~US$150M cash at listing; company notes LM26 programme funded only to end-2028 and may cost more than expected",
+      funding: "$300M+ private capital; SVAC reverse merger closed Jul 10 2026 (Nasdaq: GFUZ) with ~US$150M cash at listing; US$140.9M cash and short-term investments, no debt, at Sep 30 2026; company notes LM26 programme funded only to end-2028 and may cost more than expected",
       status: "Public company (Nasdaq: GFUZ since Jul 2026); LM26 operational, 1 keV milestone claimed Oct 2026 (not yet peer-reviewed); Lawson-equivalent targets 2028",
       progress: { stage: 3, pct: 42, note: "LM26 achieved first plasma, first compression, and a claimed ~1.1–1.2 keV electron temperature under compression (Oct 2026, submitted for peer review; ion temperature inferred ~0.46 keV); next step is 10 keV (no date), then Lawson-equivalent by 2028" },
       milestones: [
@@ -309,6 +324,7 @@ const FUSION_DATA = {
         { year: 2025, event: "LM26 first plasma (Feb); first plasma compression (Apr)", achieved: true },
         { year: 2026, event: "Definitive business combination with Spring Valley Acquisition Corp III (SVAC) announced (Jan); merger closed Jul 10, GFUZ/GFUZW trading on Nasdaq from Jul 13 with ~US$150M cash", achieved: true, note: "TechCrunch characterized the company as financially struggling ahead of the deal; >100M shares subsequently registered for resale (F-1/424B3)" },
         { year: 2026, event: "LM26 compressional heating: Te ≈ 0.72 keV (Jun), then ~1.1 keV (Thomson scattering, with UKAEA) / ~1.2 keV (AXUV) claimed at peak compression (Oct 8); non-binding framework agreement with Renexia for deployment in Italy (Jun)", achieved: true, note: "Company-reported, papers 'submitted for peer review'; ion temperature inferred only ~0.46 keV; independent commentary notes temperature still collapses at compression ratio ~2.7" },
+        { year: 2026, event: "Q3 2026 results (Nov 16): US$140.9M cash and short-term investments; operating loss US$12.4M for the quarter; first-of-a-kind plant targeted 'around 2035'", achieved: true, note: "Reported Q3 net income of US$30.2M came from non-cash fair-value gains, not operations; nine-month net loss was US$92.3M. No date given for the 10 keV milestone; filing lists material weaknesses in internal controls" },
         { year: "TBD", event: "10 keV (100M°C) plasma temperatures in LM26 (target) — originally 2026, no new date given", achieved: false, confidence: "low", note: "Milestone progression: 1 keV → 10 keV → Lawson equivalent" },
         { year: 2028, event: "Scientific breakeven equivalent (100% Lawson) target — slipped from 2026", achieved: false, confidence: "low", note: "LM26 funding runs to end-2028 and the company warns it may cost more than expected" },
         { year: "~2035", event: "First-of-a-kind commercial plant (target, stated Oct 2026)", achieved: false, confidence: "very low" }
@@ -327,7 +343,7 @@ const FUSION_DATA = {
         "1 keV electron-temperature claim is company-reported and not yet peer-reviewed; ion temperature is much lower (~0.46 keV) and 10 keV has no date",
         "Breakeven target slipped from 2026 to 2028; listed with only ~$150M cash and LM26 funded to end-2028 — further dilution likely (large resale registration already filed)"
       ],
-      sources: ["GlobeNewswire (Oct 8 2026, 1 keV milestone)", "BNN Bloomberg (Jun 2026, 0.72 keV result; Renexia agreement)", "Canadian Mining Journal (Jul 2026, Nasdaq listing)", "Fusion Fortnightly (Oct 14 2026, sceptical analysis)", "TechCrunch (Jan 2026, SVAC reverse merger)", "generalfusion.com (LM26 updates 2025)"]
+      sources: ["SEC 6-K Ex. 99.3 (Nov 16 2026, Q3 results)", "GlobeNewswire (Oct 8 2026, 1 keV milestone)", "BNN Bloomberg (Jun 2026, 0.72 keV result; Renexia agreement)", "Canadian Mining Journal (Jul 2026, Nasdaq listing)", "Fusion Fortnightly (Oct 14 2026, sceptical analysis)", "TechCrunch (Jan 2026, SVAC reverse merger)", "generalfusion.com (LM26 updates 2025)"]
     },
     {
       id: "first_light",
@@ -348,6 +364,7 @@ const FUSION_DATA = {
         { year: 2025, event: "FLARE concept published (Sep) — models 1,000x gain, 1/10th cost of fast ignition (Sep)", achieved: true },
         { year: 2026, event: "£25M funding first close (Apr) led by East X Ventures/Starmaker One with UKAEA and IP Group to commercialize FLARE; pursuing partnerships in fusion, space, and defense", achieved: true },
         { year: 2026, event: "FLARE compression stage 'validated' on in-house M3 pulsed-power facility (Sep); selected by UK Dstl for a hypervelocity impact research programme (Oct); orbital-impact-velocity tests with Texas A&M (Jun)", achieved: true, note: "Compression-only test — no ignition or gain demonstrated; cost-advantage claims are company estimates; Dstl contract value undisclosed. Non-fusion (space/defence) revenue lines now visible" },
+        { year: 2026, event: "Collaboration with the UK's STFC Central Laser Facility on fast-ignition physics for FLARE (Nov)", achieved: true, note: "Modelling work planned over the next year; no experimental gain result and no value disclosed" },
         { year: "2028+", event: "License amplifier technology to inertial fusion developers", achieved: false, confidence: "medium", note: "No FLARE licensing deal announced as of Oct 2026" }
       ],
       keyMetrics: {
@@ -363,7 +380,7 @@ const FUSION_DATA = {
         "Fusion neutron yield from original demonstration was very small",
         "Business viability as a technology licensor is unproven; 2026 wins are defence/space contracts rather than fusion licences"
       ],
-      sources: ["Nuclear Engineering International (Sep 2026, FLARE compression validation)", "firstlightfusion.com (2026 releases: Dstl, Texas A&M)", "firstlightfusion.com (Mar 2025 strategic update, Sep 2025 FLARE)", "ANS Nuclear Newswire (Mar 2025)"]
+      sources: ["ANS / The Fusion Report (Nov 2026, STFC collaboration)", "Nuclear Engineering International (Sep 2026, FLARE compression validation)", "firstlightfusion.com (2026 releases: Dstl, Texas A&M)", "firstlightfusion.com (Mar 2025 strategic update, Sep 2025 FLARE)", "ANS Nuclear Newswire (Mar 2025)"]
     },
     {
       id: "zap_energy",
@@ -376,7 +393,7 @@ const FUSION_DATA = {
       founded: 2017,
       funding: "$330M total (incl. $160M Series C + $130M Series D led by Soros Fund Management)",
       status: "Operating FuZE-Q, FuZE-3, Century, and FuZE-A; partial pivot adding fission (Apr 2026)",
-      progress: { stage: 4, pct: 25, note: "FuZE-3 achieved gigapascal plasma pressures (Nov 2025); FuZE-A online; Apr 2026 added a fission track; new CEO Zabrina Johal; ranked #16 (top fusion co.) on TIME/Statista America's Top GreenTech 2026" },
+      progress: { stage: 4, pct: 25, note: "FuZE-3 reached 2.4 GPa peak pressure with >1 keV electrons and FuZE-Q held a stable column for >15 µs, meeting two DOE milestones (Dec 2026); FuZE-A online; Apr 2026 added a fission track; new CEO Zabrina Johal; ranked #16 (top fusion co.) on TIME/Statista America's Top GreenTech 2026" },
       milestones: [
         { year: 2021, event: "Demonstrated sheared-flow stabilization in FuZE", achieved: true },
         { year: 2023, event: "FuZE-Q device operational, achieving fusion neutrons", achieved: true },
@@ -384,13 +401,14 @@ const FUSION_DATA = {
         { year: 2025, event: "$130M Series D raised; Century high-rep-rate platform launched", achieved: true },
         { year: 2026, event: "FuZE-A (5th device) brought online; new CEO Zabrina Johal named, cofounder Benj Conway becomes President; partial pivot adding small-scale fission announced (Apr)", achieved: true },
         { year: 2026, event: "Gen-3 liquid bismuth loop passed 1,000 hours of flowing operation at 400°C (~3,000 plasma shots; Aug); DOE Milestone Program approved detailed design and first prototype of a plant-grade 35 kV / 50 kA / 10 Hz pulsed-power capacitor (Oct); VP Fission Technology and VP Fuel Programs hired (Sep)", achieved: true, note: "Capacitor prototype tested only to 8 kV / 7 kA over hundreds of cycles vs a 6-billion-pulse design life; DOE payment amount not disclosed. Liquid-metal loops are explicitly dual-use for the fission track" },
+        { year: 2026, event: "Two DOE Milestone Program plasma milestones accepted (Dec 2): FuZE-Q held a sheared-flow-stabilised column for >15 µs; FuZE-3 peaked at 2.4 GPa (threshold 1.5 GPa) with electron temperature above 1 keV", achieved: true, note: "Company-reported, reviewed by DOE; related paper in Physics of Plasmas (Oct 23). Zap itself calls 15 µs 'brief in absolute terms'; no energy gain claimed" },
         { year: "Late 2020s", event: "Demonstration of net energy", achieved: false, confidence: "low" },
         { year: "2030s", event: "Commercial Z-pinch fusion systems", achieved: false, confidence: "low" }
       ],
       keyMetrics: {
         advantage: "No superconducting magnets required",
         approach: "Sheared plasma flow stabilizes Z-pinch instabilities",
-        pressure: "Gigapascal fusion plasma pressures achieved (FuZE-3, Nov 2025)",
+        pressure: "2.4 GPa peak (FuZE-3, reported Dec 2026)",
         devices: "5 fusion devices: FuZE, FuZE-Q, FuZE-3, Century, FuZE-A"
       },
       uncertainties: [
@@ -399,9 +417,9 @@ const FUSION_DATA = {
         "Electrode erosion and lifetime in reactor scenario",
         "Energy balance has not been demonstrated",
         "Apr 2026 partial pivot to fission may signal that fusion revenue timelines are too distant for near-term commercial viability; senior fission hires in H2 2026 suggest the fission track is absorbing real resources",
-        "No new plasma-physics results or funding published since the Nov 2025 gigapascal paper; 2026 milestones are component-level (liquid-metal loop, capacitor)"
+        "No new funding round found since the Series D; Dec 2026 plasma milestones are pressure and stability results, still far from energy gain"
       ],
-      sources: ["zapenergy.com (Aug 2026 bismuth loop; Oct 2026 DOE capacitor milestone)", "zapenergy.com (Nov 2025 gigapascal announcement)", "TechCrunch (Apr 2026, fission pivot)", "Neutron Bytes (Apr 2026)", "GeekWire (Nov 2025)"]
+      sources: ["zapenergy.com (Dec 2 2026, two DOE milestones)", "zapenergy.com (Aug 2026 bismuth loop; Oct 2026 DOE capacitor milestone)", "zapenergy.com (Nov 2025 gigapascal announcement)", "TechCrunch (Apr 2026, fission pivot)", "Neutron Bytes (Apr 2026)", "GeekWire (Nov 2025)"]
     },
     {
       id: "type_one",
@@ -421,6 +439,7 @@ const FUSION_DATA = {
         { year: 2025, event: "Infinity Two design basis published in Journal of Plasma Physics (Mar); first formal design review completed (May)", achieved: true },
         { year: 2025, event: "TVA letter of intent for 350 MW Infinity Two at retired Bull Run coal plant, Oak Ridge, TN", achieved: true },
         { year: 2026, event: "$87M convertible note (Jan); Tennessee TDEC issued the first US state fusion-specific byproduct-material licence for Project Infinity at Bull Run (effective Jun, reported Sep); $200M Series B closed (Oct 6), co-led by Breakthrough Energy Ventures and Clutterbuck Capital", achieved: true, note: "Series B landed at $200M vs the $250M previously reported as targeted; valuation not disclosed" },
+        { year: 2026, event: "Tennessee's first IRIS grant, with the University of Tennessee (Nov 25): $2.9M from the state matched by $2.9M from Type One for a two-year tritium-breeder project", achieved: true, note: "Small R&D award; Infinity One (2029) and the Infinity Two pilot plant (2034) remain targets" },
         { year: "H1 2027", event: "Infinity One prototype groundbreaking (target) — slipped from 'late 2026'", achieved: false, confidence: "medium", note: "NEI (Sep 2026) still said 'later in 2026'; ENR (Oct 2026) reports H1 2027. Commissioning/plasma target 2029 unchanged" },
         { year: 2029, event: "Infinity One plasma startup (target)", achieved: false, confidence: "low" },
         { year: "Mid 2030s", event: "Infinity Two ~400 MWe pilot plant at TVA Bull Run site (conventional island 2028 / fusion island 2030 targets)", achieved: false, confidence: "low" }
@@ -439,7 +458,7 @@ const FUSION_DATA = {
         "TVA partnership is a letter of intent, not a firm commitment",
         "Series B closed below the reported $250M target"
       ],
-      sources: ["Business Wire via FinancialContent (Oct 6 2026, $200M Series B)", "ENR (Oct 7 2026, H1 2027 groundbreaking)", "Nuclear Engineering International (Sep 4 2026, Tennessee licence)", "typeoneenergy.com (design review May 2025)", "TechCrunch (Jan 2026)", "Journal of Plasma Physics (2025)"]
+      sources: ["ANS Nuclear Newswire (Nov 25 2026, IRIS grant)", "Business Wire via FinancialContent (Oct 6 2026, $200M Series B)", "ENR (Oct 7 2026, H1 2027 groundbreaking)", "Nuclear Engineering International (Sep 4 2026, Tennessee licence)", "typeoneenergy.com (design review May 2025)", "TechCrunch (Jan 2026)", "Journal of Plasma Physics (2025)"]
     },
     {
       id: "nif",
@@ -460,14 +479,14 @@ const FUSION_DATA = {
         { year: 2025, event: "8.6 MJ yield, target gain 4.13x — new record using novel fuel-capsule design (Apr 2025)", achieved: true },
         { year: 2025, event: "LANL-led team achieved ignition via 'groundbreaking approach' with 2.4 MJ yield (Jun 2025)", achieved: true },
         { year: 2026, event: "LLNL leads DOE IFE-STAR ecosystem and STARFIRE Hub (~$16M, 4-yr) — one of three DOE inertial-fusion-energy science/technology hubs translating ignition toward power applications", achieved: true, note: "IFE-STAR Conference convened 2026; five thrusts incl. high-gain targets, lasers, target manufacturing" },
-        { year: 2026, event: "Enhanced Yield Capability (EYC) upgrade passed its second critical-decision gate (Apr; $26M appropriated) to raise laser energy from 2.2 to ~2.6 MJ, which LLNL says 'could quadruple yields'; Annie Kritcher received the E.O. Lawrence Award (Oct)", achieved: true, note: "No new yield record above 8.6 MJ and no updated ignition-shot count published Jun–Oct 2026; EYC has no further approval or baseline announced since Apr" },
+        { year: 2026, event: "Enhanced Yield Capability (EYC) upgrade passed its second critical-decision gate (Apr; $26M appropriated) to raise laser energy from 2.2 to ~2.6 MJ, which LLNL says 'could quadruple yields'; Annie Kritcher received the E.O. Lawrence Award (Oct)", achieved: true, note: "No new yield record above 8.6 MJ and no updated ignition-shot count found Jun–Dec 2026; EYC has no further approval or baseline announced since Apr" },
         { year: "2026+", event: "Continued ignition experiments, exploring higher yields and new approaches", achieved: false, confidence: "high" }
       ],
       keyMetrics: {
         laserEnergy: "2.05-2.2 MJ (192 beams)",
         peakFusionYield: "8.6 MJ (April 2025)",
         peakTargetGain: "4.13x (April 2025)",
-        totalIgnitionShots: "10+ (as of Oct 2025; no updated count published through Oct 2026)",
+        totalIgnitionShots: "10+ (as of Oct 2025; no updated count found through Dec 2026)",
         wallPlugEfficiency: "~0.5% (laser is ~1% efficient)",
         repetitionRate: "~1 shot per day (not suitable for power)"
       },
@@ -497,10 +516,11 @@ const FUSION_DATA = {
         { year: 2023, event: "EAST sustained 70M°C plasma for 403 seconds", achieved: true },
         { year: 2025, event: "EAST sustained steady-state H-mode plasma for 1,066 seconds (17 min 46 sec), shot #150425 (Jan 2025)", achieved: true, note: "Total injected energy: 3.05 GJ; tungsten divertor with lithium injection" },
         { year: 2025, event: "BEST 400-ton Dewar base installed (Oct) — largest vacuum component ever produced in China's fusion program; CNNC-led state fusion company CFEC established in Shanghai (Jul, ~$2.1B registered capital)", achieved: true },
-        { year: 2026, event: "Private firm Energy Singularity's HH70 (world's first fully-HTS tokamak) sustained a 1,337s (~22 min) steady-state long-pulse plasma current, via AI-based control (campaign ran Nov 2025: 120s → 335s → 1,337s)", achieved: true, note: "Longest by a commercially built device; surpasses EAST's 1,066s under different conditions/parameters" },
+        { year: 2026, event: "Private firm Energy Singularity's HH70 (world's first fully-HTS tokamak) sustained a 1,337s (~22 min) steady-state long-pulse plasma current, via AI-based control (campaign ran Nov 2025: 120s → 335s → 1,337s)", achieved: true, note: "Longest by a commercially built device at the time; since superseded by HH70's own Dec 2026 shots" },
         { year: 2026, event: "EAST raised line-averaged electron density to ~1.3–1.65 (×10^19 m^-3 range), up from prior 0.8–1.0 (Jan 2026)", achieved: true },
         { year: 2026, event: "ASIPP completed full-parameter tests of a 582-tonne toroidal-field coil (21 m × 12 m, 100 kA, 6.5 T) and an HTS central solenoid (rated 46.5 kA, tested to 60 kA) (Jun); state media claim 100% domestic magnet supply and superconductor cost down from 400 to 100 yuan/m", achieved: true, note: "Xinhua labels these 'EAST magnets' but NEI/CGTN describe them as CRAFT prototype magnets for BEST/CFETR — the coil is far larger than any EAST component. State-reported" },
         { year: 2026, event: "BEST project campus formally delivered and put into use (Oct 1); core components arriving since Jul; main machine in four-layer nested assembly (vacuum vessel → thermal shield → TF magnets → in-vessel components), '>50% of planned tasks complete'; CFEC signed a memorandum of cooperation with the ITER Organization and CNNC opened HL-3 joint experiments to foreign partners (Sep, IAEA General Conference)", achieved: true, note: "All state/company-reported; ITER MoC not corroborated on ITER's own site" },
+        { year: 2026, event: "Energy Singularity's privately built HH70 reported 11,339 s at ~10M °C electron temperature (Dec 8), then 19,835 s (~5 h 30 min, Dec 11), which it says passes TRIAM-1M's 2003 tokamak duration record of 18,974 s", achieved: true, note: "Company-reported, not peer-reviewed. The longer shot ran at only 18.7 kA plasma current and 1.4 GJ energy turnover, with no temperature given; it shows steady-state HTS operation, not fusion performance" },
         { year: 2027, event: "BEST construction complete (target); first plasma and Q~5 burning plasma to follow", achieved: false, confidence: "medium", note: "Construction began 2023. Nov 2025 BEST research plan said 'first plasma 2027'; Oct 2026 state messaging says 'construction complete end-2027' — a softening, though no slip has been announced. D-T electricity demonstration targeted 'around 2030'" },
         { year: "Early 2030s", event: "CFETR completion target — >1 GW fusion power, Q~30 design goal", achieved: false, confidence: "low" },
         { year: "~2050", event: "China targets commercial fusion (CNNC stated goal)", achieved: false, confidence: "low" }
@@ -514,12 +534,12 @@ const FUSION_DATA = {
       uncertainties: [
         "CFETR timeline depends on Chinese government priorities and funding",
         "Long-pulse operations at moderate parameters don't directly translate to net energy at reactor-relevant conditions",
-        "Publication transparency varies; some results (e.g., Energy Singularity's 1,337s) are company/state-announced and corroborated mainly via Chinese media rather than peer review",
+        "Publication transparency varies; some results (e.g., Energy Singularity's 19,835s) are company/state-announced and corroborated mainly via Chinese media rather than peer review",
         "BEST's 2027 milestone has quietly shifted in state messaging from 'first plasma' to 'construction complete'; Q~5 burning-plasma operation has never been achieved in a magnetic device",
         "No new EAST plasma records in 2026; the Jun 2026 magnet tests were mislabelled 'EAST' in some state media and are better read as BEST/CFETR prototype hardware",
         "Temperature reports vary by source (ion vs electron temperature measurements)"
       ],
-      sources: ["CGTN / Global Times (Oct 1 2026, BEST campus delivery)", "Nuclear Engineering International (Oct 6 2026, BEST; Jul 2 2026, CRAFT magnet tests)", "Xinhua (Jun 28 2026, magnet tests)", "Global Times via GlobeNewswire (Sep 17 2026, CFEC–ITER MoC)", "EUROfusion (BEST research plan, Nov 2025)", "Chinese Academy of Sciences (Oct 2025, BEST Dewar)", "Physics World (Jan 2025, EAST 1,066s)", "ASIPP publications"]
+      sources: ["energysingularity.cn (Dec 8 and Dec 11 2026, HH70 records)", "CGTN / Global Times (Oct 1 2026, BEST campus delivery)", "Nuclear Engineering International (Oct 6 2026, BEST; Jul 2 2026, CRAFT magnet tests)", "Xinhua (Jun 28 2026, magnet tests)", "Global Times via GlobeNewswire (Sep 17 2026, CFEC–ITER MoC)", "EUROfusion (BEST research plan, Nov 2025)", "Chinese Academy of Sciences (Oct 2025, BEST Dewar)", "Physics World (Jan 2025, EAST 1,066s)", "ASIPP publications"]
     },
     {
       id: "kstar",
@@ -531,14 +551,15 @@ const FUSION_DATA = {
       description: "Korea Superconducting Tokamak Advanced Research device. Tungsten divertor successfully installed (Dec 2023), showing 25% surface temp reduction. Targeting 300 seconds at 100M°C by end of 2026.",
       founded: 2008,
       funding: "~$400M construction + ongoing operations",
-      status: "Operational with full-tungsten wall; 300s-at-100M°C target for 2026 not yet reported; Korea reorganising toward a 'Korean Innovative Fusion Reactor' / K-Moonshot programme",
-      progress: { stage: 3, pct: 75, note: "48s at 100M°C record (2023); ≥102s H-mode after full-tungsten conversion (Jun 2026 — whether 100M°C was held for 48s or 102s is disputed between sources); 300s target for 2026 unmet as of Oct 2026" },
+      status: "Operational with full-tungsten wall; no report found of the 2026 target of 300s at 100M°C; Korea cleared a KRW 1.48T fusion programme for 2027–36 (Nov 2026)",
+      progress: { stage: 3, pct: 75, note: "48s at 100M°C record (2023); ≥102s H-mode after full-tungsten conversion (Jun 2026 — whether 100M°C was held for 48s or 102s is disputed between sources); no report of the 2026 300s target being met as of late Dec 2026" },
       milestones: [
         { year: 2021, event: "Sustained 100M°C plasma for 30 seconds", achieved: true },
         { year: 2023, event: "100M°C ion temperature for 48 seconds (record); 102 seconds continuous H-mode operation", achieved: true },
         { year: 2024, event: "Tungsten divertor installed and operational (Dec 2023); 25% reduction in surface temperature under similar heat loads", achieved: true },
         { year: 2026, event: "KFE reported a 102-second plasma after full-tungsten wall conversion (Jun); KFE reorganised (Aug) with a new Innovative Fusion Reactor Design Group and a 'K-Moonshot Fusion Project' director (Sep)", achieved: true, note: "Secondary sources disagree on whether the 102s was at 100M°C ion temperature or H-mode duration with 48s at 100M°C; KFE primary release not reachable. Korean Innovative Fusion Reactor conceptual design starts 2026 (KRW 2.1B); Naju facility KRW 1.2T planned 2027–36" },
-        { year: 2026, event: "Target: 300 seconds at 100M°C with tungsten divertor and AI-assisted control", achieved: false, confidence: "low", note: "No result reported as of Oct 2026; ~2 months remain in the target year" },
+        { year: 2026, event: "South Korea's KRW 1.48T (~$1.1B) fusion R&D and demonstration-infrastructure programme cleared preliminary feasibility review (Nov 5), running 2027–2036 with KRW 1.29T of state funding, centred on Naju", achieved: true, note: "Approval of a ten-year plan, still subject to annual budgets. Headlines citing KRW 2.2T include non-fusion projects" },
+        { year: 2026, event: "Target: 300 seconds at 100M°C with tungsten divertor and AI-assisted control", achieved: false, confidence: "low", note: "No result found as of Dec 26 2026; the target year is all but over" },
         { year: "2030s", event: "Korean Innovative Fusion Reactor / K-Moonshot (supersedes K-DEMO naming); 5th Basic Plan 2027–31 in preparation", achieved: false, confidence: "low" }
       ],
       keyMetrics: {
@@ -547,12 +568,12 @@ const FUSION_DATA = {
         divertor: "Full tungsten plasma-facing wall (divertor Dec 2023; full conversion by 2026)"
       },
       uncertainties: [
-        "300-second target at 100M°C is ambitious with new divertor and has not been reported with two months left in 2026",
+        "300-second target at 100M°C is ambitious with new divertor and had not been reported by late Dec 2026",
         "Jun 2026 102s result is reported inconsistently across secondary sources",
         "K-DEMO plans are early stage and the national vehicle is being renamed/reorganised (K-Moonshot), which can mask schedule resets",
         "Transition from research tokamak to power plant design"
       ],
-      sources: ["Fusion Energy News (Jun 15 2026, 102s result)", "Financial News Korea (Sep 22 2026, KFE reorganisation)", "EnergyKor (May 2026, 5th Basic Plan)", "kfe.re.kr", "CNN (Apr 2024)", "Nuclear Fusion journal"]
+      sources: ["Seoul Economic Daily (Nov 5 2026, fusion programme approval)", "Fusion Energy News (Jun 15 2026, 102s result)", "Financial News Korea (Sep 22 2026, KFE reorganisation)", "EnergyKor (May 2026, 5th Basic Plan)", "kfe.re.kr", "CNN (Apr 2024)", "Nuclear Fusion journal"]
     },
     {
       id: "jt60sa",
@@ -564,14 +585,15 @@ const FUSION_DATA = {
       description: "Joint EU-Japan tokamak, certified by Guinness as world's largest tokamak (160 m³ plasma volume). Undergoing major upgrades (2024-2026) with new diagnostics and heating systems. Experiments resume late 2026.",
       founded: 2013,
       funding: "~$1.5B (EU-Japan joint)",
-      status: "Upgrade phase; experiments resume late 2026",
-      progress: { stage: 3, pct: 35, note: "First plasma Oct 2023; undergoing upgrades 2024-2026; 150+ experimental proposals; collaborations with PPPL, General Atomics" },
+      status: "Upgrade and commissioning phase; next campaign (OP2) now scheduled for early 2027",
+      progress: { stage: 3, pct: 35, note: "First plasma Oct 2023; upgrades 2024-2026, next campaign (OP2) scheduled to begin early 2027 (was end-2026); 150+ experimental proposals; collaborations with PPPL, General Atomics" },
       milestones: [
         { year: 2023, event: "First plasma achieved (October 2023)", achieved: true },
         { year: 2024, event: "Certified by Guinness as world's largest tokamak (160 m³ plasma volume)", achieved: true },
         { year: "2024-2026", event: "Major upgrades incl. two 8m-diameter in-vessel coils wound inside the machine, new diagnostics and heating; integrated commissioning restarted (May 2026)", achieved: true, note: "Followed ~2-year shutdown; EU-Japan restart announced May 2026" },
-        { year: "Late 2026", event: "New round of experiments begins (~6 months); 150+ proposals submitted by EU, Japan, and ITER scientists", achieved: false, confidence: "high", note: "No plasma reported as of Oct 2026; trackers still say 'from end-2026' — target unchanged, not slipped" },
+        { year: "Early 2027", event: "New round of experiments (OP2) begins (~6 months); 150+ proposals submitted by EU, Japan, and ITER scientists", achieved: false, confidence: "high", note: "Target; moved from end-2026 to early 2027 per EUROfusion" },
         { year: 2026, event: "Japan adopted a national 'Public-Private Investment Roadmap for Fusion Energy' (Jul 21): ~¥3.1 trillion public+private investment through FY2040, 2030s demonstration plant, staged safety regulation; METI conditionally selected four operators (EX-Fusion, Helical Fusion, LINEA Innovation, Starlight Engine) for a ~¥60B power-demonstration subsidy programme (Sep)", achieved: true, note: "Policy context for Japan's programme, of which JT-60SA is the flagship device; formal METI grant decisions were due 'as early as Oct 2026' and are not yet confirmed. QST's accelerated JA DEMO prototype targets 2038" },
+        { year: 2026, event: "Japan's Diet passed the Fusion Energy Promotion Act (Dec 11), requiring a Cabinet-approved national Fusion Energy Basic Plan and separating fusion from fission regulation; 23 experiments selected for JT-60SA's OP2 campaign (Sep–Oct)", achieved: true, note: "The Act sets a framework, not a budget. OP2 has moved from end-2026 to early 2027 per EUROfusion" },
         { year: "2027-2030", event: "Advanced tokamak scenario development; PPPL and GA collaborations", achieved: false, confidence: "high" },
         { year: "2030s", event: "Support ITER operations with scenario optimization", achieved: false, confidence: "medium" }
       ],
@@ -585,7 +607,7 @@ const FUSION_DATA = {
         "Value depends partly on ITER timeline",
         "Upgrade phase delays could push experiment start"
       ],
-      sources: ["Cabinet Office Japan (Jul 21 2026, fusion investment roadmap)", "FIA / World Nuclear News (Sep 2026, METI demonstration selections)", "Nuclear Engineering International (Mar 2026, QST JA DEMO acceleration)", "Fusion for Energy (upgrade & restart announcements)", "ITER.org (2026 experiments preview)", "QST Japan (Guinness record)"]
+      sources: ["FIA / JEPIC (Dec 2026, Fusion Energy Promotion Act)", "EUROfusion (OP2 experiment selection)", "Cabinet Office Japan (Jul 21 2026, fusion investment roadmap)", "FIA / World Nuclear News (Sep 2026, METI demonstration selections)", "Nuclear Engineering International (Mar 2026, QST JA DEMO acceleration)", "Fusion for Energy (upgrade & restart announcements)", "ITER.org (2026 experiments preview)", "QST Japan (Guinness record)"]
     },
     {
       id: "step",
@@ -605,6 +627,7 @@ const FUSION_DATA = {
         { year: 2025, event: "ILIOS consortium (Kier, Nuvia, AL_A, Aecom, Turner & Townsend) appointed for site redevelopment", achieved: true },
         { year: 2026, event: "Move 'from research to delivery' at West Burton (Mar); first public consultation (Jan 14–Mar 11); West Burton site ownership transferred to UKAEA; Construction, Magnets and Information Systems partners in place; new UK Fusion Energy Strategy published (Apr 2026)", achieved: true },
         { year: 2026, event: "Concept-design update published in J. Fusion Energy: major radius grown 3.6 → 4.275 m, centre-column life 0.22 → 0.6 full-power-years, blanket switched from liquid lithium to solid Li2O; senior hires incl. Head of DCO (Oct); draft National Policy Statement EN-8 for fusion under Parliamentary scrutiny (oral evidence Sep 9), designation deadline Nov 30 2026; Dennis Whyte appointed UKAEA CEO (Aug)", achieved: true, note: "Design growth signals earlier compactness assumptions were optimistic; EN-8 not yet designated" },
+        { year: 2026, event: "UK Fusion Energy opened a tender for five STEP partner lots worth up to £115M (Nov 13), with bids due Jan 29 2027 and contracts expected from Apr 2027", achieved: true, note: "Ceiling value, not committed spend. No confirmation found that planning statement EN-8 was designated by its Nov 30 deadline" },
         { year: "~2030", event: "Construction start (per UKIFS, Dec 2025); Development Consent Order process began Jan 2026", achieved: false, confidence: "low" },
         { year: "~2032", event: "Fully evolved design and approval to build", achieved: false, confidence: "medium" },
         { year: "2032-2035", event: "Construction", achieved: false, confidence: "low" },
@@ -622,7 +645,7 @@ const FUSION_DATA = {
         "UK fusion regulatory framework still developing for power plant licensing; fusion NPS (EN-8) not yet designated",
         "2026 design update enlarged the machine and changed the blanket concept — a sign the design is still moving materially; UK officials declined to endorse industry cost claims at the Sep 2026 EN-8 hearing"
       ],
-      sources: ["stepfusion.com (Oct 2026 appointments)", "Journal of Fusion Energy (2026 STEP concept design overview)", "UK Parliament ESNZ Committee (EN-8 scrutiny, Sep 2026)", "West Lindsey Council (Mar 2026)", "GOV.UK New UK Fusion Energy Strategy (Apr 2026)", "World Nuclear News (UKIFS establishment)"]
+      sources: ["ANS / The Fusion Report (Nov 2026, STEP procurement)", "stepfusion.com (Oct 2026 appointments)", "Journal of Fusion Energy (2026 STEP concept design overview)", "UK Parliament ESNZ Committee (EN-8 scrutiny, Sep 2026)", "West Lindsey Council (Mar 2026)", "GOV.UK New UK Fusion Energy Strategy (Apr 2026)", "World Nuclear News (UKIFS establishment)"]
     },
     {
       id: "marvel",
@@ -652,6 +675,7 @@ const FUSION_DATA = {
         laserFacility: "~$160M 'ATLAS' facility at Colorado State University: three ultra-high-intensity lasers delivering ~7 petawatts at a hair-width target; ground broken Oct 2025, substantial completion Dec 2026, opening 2027"
       },
       uncertainties: [
+        "No confirmation found by Dec 26 2026 that the ATLAS building reached its December 2026 substantial-completion target",
         "Nonthermal laser fusion is less validated than thermal ICF",
         "Still early stage — laser facility not yet operational and its opening has slipped to 2027",
         "Target physics at these conditions is not well understood",
@@ -679,7 +703,7 @@ const FUSION_DATA = {
         { year: 2025, event: "Water-cooled divertor completed and operational (enables up to 30-min pulses at full heating power)", achieved: true },
         { year: 2025, event: "New energy turnover record: 1.8 GJ over 6-minute run (90 hydrogen pellets injected)", achieved: true },
         { year: 2025, event: "World-best fusion triple product sustained for 43 seconds on the final day of the OP2.3 campaign (May 22), exceeding JET/JT-60U at comparable durations; peak ion temp ~40M°C, fueled by an ORNL pellet injector", achieved: true },
-        { year: "2026", event: "OP2.4 experimental campaign (Sep–Dec 2026 per IPP; EUROfusion lists Aug–Dec) after maintenance", achieved: false, confidence: "high", note: "No results or campaign-start release found as of late Oct 2026. IPP and Columbia University established a $13.3M/5-yr 'Max Planck Columbia Center' using W7-X from 2027 (Oct 2026), with Proxima Fusion participating" },
+        { year: "2026", event: "OP2.4 experimental campaign (Sep–Dec 2026 per IPP; EUROfusion lists Aug–Dec) after maintenance", achieved: false, confidence: "high", note: "Began mid-Sep and was due to end mid-Dec 2026, aiming for >500 s discharges and 6 GJ energy throughput (goals); no results published as of Dec 26 2026. IPP and Columbia University established a $13.3M/5-yr 'Max Planck Columbia Center' using W7-X from 2027 (Oct 2026), with Proxima Fusion participating" },
         { year: "2028-2035", event: "30-minute plasma operations at full performance", achieved: false, confidence: "medium" }
       ],
       keyMetrics: {
@@ -694,7 +718,7 @@ const FUSION_DATA = {
         "Research device, not on path to direct power production",
         "Long-duration results at moderate temperatures, not reactor-relevant conditions"
       ],
-      sources: ["IPP Greifswald (ipp.mpg.de/w7x; OP2.4 proposals page)", "ANS Nuclear Newswire (Oct 21 2026, IPP–Columbia center)", "World Nuclear News (performance records)", "EUROfusion (gigajoule milestone)", "Nature Physics publications"]
+      sources: ["EUROfusion (2026, OP2.4 campaign goals)", "IPP Greifswald (ipp.mpg.de/w7x; OP2.4 proposals page)", "ANS Nuclear Newswire (Oct 21 2026, IPP–Columbia center)", "World Nuclear News (performance records)", "EUROfusion (gigajoule milestone)", "Nature Physics publications"]
     },
     {
       id: "proxima",
@@ -714,6 +738,7 @@ const FUSION_DATA = {
         { year: 2026, event: "Alpha Alliance launched (30+ companies, Feb) to build the 'Alpha' net-energy stellarator demonstrator in Garching; MOU with Free State of Bavaria, RWE and Max Planck IPP (Mar)", achieved: true },
         { year: 2026, event: "Series A extended to €200M", achieved: true },
         { year: 2026, event: "€411M round at €2.4B valuation (Jul 7) led by XTX Ventures and East X Ventures with RWE, Google, KfW Capital, SPRIND, EIC Fund — Europe's largest fusion raise; MOU for a €140M HTS tape factory in Lower Saxony (state contributing €21M, Sep); Germany launched a €500M SPRIND milestone-based fusion programme to 2029, up to €2.5B long-term (Oct 8)", achieved: true, note: "Federal/EU funds for Alpha are expected, not committed; the SPRIND programme's first milestone is only a demo-plant blueprint. Alpha needs ~20,000 km of HTS tape, a market dominated by Asian suppliers" },
+        { year: 2026, event: "First radial plate for the Stellarator Model Coil manufactured with three German partners (reported Dec); HTS-tape MOU with Fujikura and gyrotron MOU with Kyoto Fusioneering (Oct)", achieved: true, note: "One structural component, not a tested coil; the MOUs disclose no volumes, prices or dates" },
         { year: 2027, event: "Stellarator Model Coil (SMC) completion — HTS magnet de-risking demonstrator (target)", achieved: false, confidence: "medium" },
         { year: 2031, event: "Alpha demonstrator operational targeting net energy gain (Q>1), ~€2B (target)", achieved: false, confidence: "low" },
         { year: "2030s", event: "Stellaris commercial stellarator power plant", achieved: false, confidence: "very low" }
@@ -732,7 +757,7 @@ const FUSION_DATA = {
         "€2.4B valuation is priced on a 2031 net-energy target with no hardware yet built",
         "No stellarator has achieved reactor-relevant net-energy conditions"
       ],
-      sources: ["proximafusion.com (Jul 7 2026, €411M round)", "Neutron Bytes (Jul 2026, funding analysis)", "TechCrunch (Sep 10 2026, HTS tape factory)", "deutschland.de / FIA (Oct 2026, German €500M programme)", "proximafusion.com (Stellaris concept)", "ANS Nuclear Newswire (Mar 2026, Bavaria/RWE/Max Planck MOU)"]
+      sources: ["The Fusion Report (Oct 30 and Dec 4 2026)", "proximafusion.com (Jul 7 2026, €411M round)", "Neutron Bytes (Jul 2026, funding analysis)", "TechCrunch (Sep 10 2026, HTS tape factory)", "deutschland.de / FIA (Oct 2026, German €500M programme)", "proximafusion.com (Stellaris concept)", "ANS Nuclear Newswire (Mar 2026, Bavaria/RWE/Max Planck MOU)"]
     },
     {
       id: "pacific_fusion",
@@ -751,6 +776,7 @@ const FUSION_DATA = {
         { year: 2024, event: "Emerged from stealth with a $900M milestone-structured Series A (Oct)", achieved: true },
         { year: 2025, event: "General Atomics partnership to test a production-scale pulser module (impedance-matched Marx generator) (Apr); $1B Research & Manufacturing Campus selected at Mesa del Sol, Albuquerque NM (Sept)", achieved: true },
         { year: 2026, event: "SIRIUS 4-stage impedance-matched Marx generator prototype at LLNL (under CRADA) passed 3,000 full-power shots (Jul); groundbreaking on the ~$1B Research & Manufacturing Campus / Demonstration System at Mesa del Sol, Albuquerque, with an NNSA MOU on high-yield fusion and pulsed power (Aug 25); modular pulser components to be built in Los Lunas, NM", achieved: true, note: "Company-reported; the full-scale production pulser module — the stated 'next major technical milestone' — had not been demonstrated as of Aug 2026. No milestone-tranche release of the $900M has been reported" },
+        { year: 2026, event: "New Mexico issued its first radioactive materials licence to a private fusion company (reported Nov 20), allowing up to 15,000 curies (~1.5 g) of tritium at the Albuquerque campus", achieved: true, note: "A materials licence, not evidence of performance; the full-scale pulser module has still not been reported as demonstrated" },
         { year: "Late 2026", event: "Full-scale pulser module demonstration (target, 'coming months' per Jul 2026 CTO blog)", achieved: false, confidence: "medium" },
         { year: 2030, event: "Demonstration system (>100 MJ yield) attempts net facility gain (target)", achieved: false, confidence: "low" },
         { year: "2030s", event: "Commercial pulsed magnetic fusion plant", achieved: false, confidence: "very low" }
@@ -768,7 +794,7 @@ const FUSION_DATA = {
         "Net facility gain ≠ net electricity; balance-of-plant and rep-rate remain far off",
         "Very early stage despite the large raise"
       ],
-      sources: ["World Nuclear News (Aug 2026, Albuquerque groundbreaking)", "TechCrunch (Aug 25 2026)", "pacificfusion.com (Jul 2026 CTO blog, SIRIUS 3,000 shots)", "ANS Nuclear Newswire (pulsed magnetic concept; General Atomics)", "Power Engineering (Series A)", "PitchBook"]
+      sources: ["ANS Nuclear Newswire (Nov 20 2026, tritium licence)", "World Nuclear News (Aug 2026, Albuquerque groundbreaking)", "TechCrunch (Aug 25 2026)", "pacificfusion.com (Jul 2026 CTO blog, SIRIUS 3,000 shots)", "ANS Nuclear Newswire (pulsed magnetic concept; General Atomics)", "Power Engineering (Series A)", "PitchBook"]
     },
     {
       id: "inertia",
@@ -781,11 +807,12 @@ const FUSION_DATA = {
       founded: 2024,
       funding: "$450M (Feb 11, 2026) led by Bessemer Venture Partners and Alphabet's GV; also Threshold Ventures, Modern Capital",
       status: "Livermore HQ and target-fabrication lab opened (Jul 2026); Thunderwall 'unit cell' laser prototype planned on site; no Inertia laser has yet fired",
-      progress: { stage: 1, pct: 18, note: "Founded 2024 on NIF ignition heritage; 50,000 sq ft Livermore HQ with fuel-target manufacturing lab opened Jul 2026; with LLNL cut D-T ice-layer fabrication from up to a week to 2–3 hours (Aug 2026); the 'Thunderwall' rep-rated laser line remains unbuilt — no Inertia hardware has fired at a target" },
+      progress: { stage: 1, pct: 18, note: "Founded 2024 on NIF ignition heritage; 50,000 sq ft Livermore HQ with fuel-target manufacturing lab opened Jul 2026; with LLNL cut D-T ice-layer fabrication from up to a week to 2–3 hours (Aug 2026); the 'Thunderwall' rep-rated laser line passed a design review with LLNL (Dec 2026, completion targeted 2029) but remains unbuilt — no Inertia hardware has fired at a target" },
       milestones: [
         { year: 2025, event: "Company unveiled (Aug); founding team Jeff Lawson (CEO), Annie Kritcher (Chief Scientist), Mike Dunne (CTO)", achieved: true, note: "Kritcher led NIF's record-gain target design; Dunne is former LLNL IFE program director" },
         { year: 2026, event: "Raised $450M led by Bessemer and Alphabet's GV (Feb 11)", achieved: true },
         { year: 2026, event: "Opened 50,000 sq ft Livermore HQ with fuel-target manufacturing and metrology lab (Jul 10); with LLNL (Inertia funds ~50 LLNL staff) cut D-T ice-layer fabrication time from up to a week to 2–3 hours (Aug)", achieved: true, note: "Remaining target-factory gaps per Inertia: carbon-shell industrialisation, thin films, automated batch assembly. Pilot-plant groundbreaking ~2030, power mid-2030s (targets)" },
+        { year: 2026, event: "Design review of the Thunderwall laser beamline completed with LLNL (Dec 3): 10 kJ at 351 nm, 10 shots per second, 10% wall-plug efficiency; completion at Livermore targeted for 2029", achieved: true, note: "All figures are design targets, not measurements; a commercial plant would need about 1,000 such lasers" },
         { year: "Late 2020s", event: "Build high-rep-rate laser and demonstrate rep-rated ICF (target)", achieved: false, confidence: "low" },
         { year: "2030s", event: "ICF pilot plant (target)", achieved: false, confidence: "very low" }
       ],
@@ -802,7 +829,7 @@ const FUSION_DATA = {
         "Net facility/target gain ≠ net electricity; driver efficiency is the central problem",
         "Rep-rated, high-energy lasers at the required efficiency and durability are unproven"
       ],
-      sources: ["ANS Nuclear Newswire (Aug 25 2026, fuel fabrication with LLNL)", "TechCrunch (Aug 20 2026)", "Livermore Vine (Jul 14 2026, HQ opening)", "TechCrunch (Feb 2026)", "Bloomberg (Feb 2026)", "optics.org (pilot plant)"]
+      sources: ["inertia.com (Dec 3 2026, Thunderwall design review)", "ANS Nuclear Newswire (Aug 25 2026, fuel fabrication with LLNL)", "TechCrunch (Aug 20 2026)", "Livermore Vine (Jul 14 2026, HQ opening)", "TechCrunch (Feb 2026)", "Bloomberg (Feb 2026)", "optics.org (pilot plant)"]
     }
   ],
 
@@ -841,7 +868,7 @@ const FUSION_DATA = {
       detail: "CFS demonstrated a 20T large-bore HTS magnet in 2021 - a landmark achievement. Tokamak Energy's Demo4 full-HTS system completed a 14-month campaign at 13.7 T peak (Sep 2026). SPARC's 18 TF coils are being installed (8 of 18 by Sep 2026). Manufacturing scale-up and cost reduction are the remaining challenges; the first industrial-scale tape orders and factories were announced in 2026.",
       confidence: 76,
       validatedBy: ["CFS 20T magnet demo (2021)", "Tokamak Energy Demo4: 13.7 T peak, ~10,000 h energised, >90 joints (2026)", "China ASIPP HTS central solenoid tested to 60 kA (Jun 2026)", "Various industrial HTS demonstrations"],
-      remainingGaps: ["Full toroidal magnet set not yet operated in a fusion device (SPARC installation due to complete end-2026)", "Radiation effects on HTS in fusion neutron environment", "Cost of REBCO tape at volume production — supply concentrated in a few Asian producers; CFS's 10,000 km Fujikura order and Proxima's planned €140M plant are the first scale-up moves", "Joint and quench management in full-scale systems"]
+      remainingGaps: ["Full toroidal magnet set not yet operated in a fusion device (SPARC installation targeted for end-2026; no completion reported as of Dec 26 2026)", "Radiation effects on HTS in fusion neutron environment", "Cost of REBCO tape at volume production — supply concentrated in a few Asian producers; CFS's 10,000 km Fujikura order and Proxima's planned €140M plant are the first scale-up moves", "Joint and quench management in full-scale systems"]
     },
     {
       id: "tritium_breeding",
@@ -893,10 +920,10 @@ const FUSION_DATA = {
       name: "Regulatory Framework",
       description: "Fusion needs a clear, proportionate regulatory framework distinct from fission.",
       status: "partially_validated",
-      detail: "UK pioneered fusion-specific regulation (not classified as nuclear fission) and is now adding a planning National Policy Statement (EN-8). US NRC proposed a byproduct-material (Part 30) fusion rule in Feb 2026; the final rule has not issued, but Agreement States are already licensing: Tennessee issued the first fusion-specific licence (Type One, Aug 2026) and Washington licensed Helion's Orion (Jun 2026). Japan's Jul 2026 roadmap adopts staged safety regulation; Italy's 2026 nuclear law names fusion. Key question: will fusion be regulated like fission (costly, slow) or receive proportionate risk-based regulation?",
+      detail: "UK pioneered fusion-specific regulation (not classified as nuclear fission) and is now adding a planning National Policy Statement (EN-8). US NRC proposed a byproduct-material (Part 30) fusion rule in Feb 2026; the final rule has not issued, but Agreement States are already licensing: Tennessee issued the first fusion-specific licence (Type One, Aug 2026) and Washington licensed Helion's Orion (Jun 2026). Japan's Dec 2026 Fusion Energy Promotion Act separates fusion from fission regulation; Italy's 2026 nuclear law names fusion. Key question: will fusion be regulated like fission (costly, slow) or receive proportionate risk-based regulation?",
       confidence: 58,
       validatedBy: ["UK fusion regulatory framework (2021)", "US NRC proposed fusion rule (Feb 2026)", "First US state fusion licences: Tennessee (Type One), Washington (Helion) — 2026", "IAEA fusion safety guidance"],
-      remainingGaps: ["US NRC final fusion rule not complete (target 'Fall 2026' missed so far; statutory deadline end-2027)", "EU Fusion Strategy unpublished; UK EN-8 not yet designated", "International harmonization", "Waste classification for activated materials", "Tritium handling regulations at commercial scale", "Public acceptance and licensing timeline"]
+      remainingGaps: ["US NRC final fusion rule not complete (target 'Fall 2026' missed so far; statutory deadline end-2027)", "EU fusion rules only to be proposed before 2030; no confirmation that UK EN-8 is designated", "International harmonization", "Waste classification for activated materials", "Tritium handling regulations at commercial scale", "Public acceptance and licensing timeline"]
     },
     {
       id: "economics",
@@ -948,22 +975,22 @@ const FUSION_DATA = {
         signal: "Governments move from strategies to funded programmes",
         date: "2022-2026",
         significance: "medium",
-        detail: "H2 2026 brought a cluster of concrete national commitments: Japan adopted a ~¥3.1 trillion public-private fusion investment roadmap through FY2040 and METI conditionally selected four operators for a ~¥60B demonstration subsidy (Jul–Sep); Germany launched a €500M milestone-based programme via SPRIND (up to €2.5B long-term, Oct); the UK committed £2.5B over five years and put a fusion National Policy Statement (EN-8) before Parliament; Italy's nuclear law names fusion; the US saw a bipartisan $10B 'American Leadership in Fusion Act' introduced and the Commerce Department offer up to $389M in CHIPS R&D funds to fusion-linked firms for equity. Earlier: US Bold Decadal Vision, UK STEP, China's CFEC state company, Korea's K-Moonshot reorganisation.",
-        caveat: "Most of these are authorisations, roadmaps or conditional selections rather than appropriated money — the US bill is not enacted and FY2027 appropriations are running on a continuing resolution; the EU Fusion Strategy promised for Q1 2026 remains unpublished; Germany's first SPRIND milestone is only a blueprint. Government targets often slip and commitments may not survive political cycles."
+        detail: "H2 2026 brought a cluster of concrete national commitments: Japan adopted a ~¥3.1 trillion public-private fusion investment roadmap through FY2040 and METI conditionally selected four operators for a ~¥60B demonstration subsidy (Jul–Sep); Germany launched a €500M milestone-based programme via SPRIND (up to €2.5B long-term, Oct); the UK committed £2.5B over five years and put a fusion National Policy Statement (EN-8) before Parliament; Italy's nuclear law names fusion; the US saw a bipartisan $10B 'American Leadership in Fusion Act' introduced and the Commerce Department offer up to $389M in CHIPS R&D funds to fusion-linked firms for equity. In Nov–Dec, South Korea cleared a KRW 1.48T programme for 2027–36, the EU published its first fusion strategy (€150M partnership to 2027 plus a €40M challenge) and Japan passed a Fusion Energy Promotion Act. Earlier: US Bold Decadal Vision, UK STEP, China's CFEC state company, Korea's K-Moonshot reorganisation.",
+        caveat: "Most of these are authorisations, roadmaps or conditional selections rather than appropriated money — the US bill is not enacted and US FY2027 funding is on a second stopgap to Mar 19 2027; the EU's two pilot facilities depend on Member States and industry to pay for them; Germany's first SPRIND milestone is only a blueprint. Government targets often slip and commitments may not survive political cycles."
       },
       {
-        signal: "EAST shatters duration record: 1,066 seconds",
-        date: "January 2025",
+        signal: "Long-pulse records fall repeatedly: EAST, WEST, HH70",
+        date: "January 2025 – December 2026",
         significance: "medium",
-        detail: "EAST sustained steady-state H-mode plasma for 1,066 seconds (17 min 46 sec, Jan 2025), 2.6x its previous 403-second record. KSTAR: 48 seconds at 100M°C, targeting 300 seconds by 2026. W7-X set world record triple product for >30s durations (May 2025).",
-        caveat: "Long pulses at moderate parameters don't directly translate to power-relevant conditions. Temperature reports vary by measurement point."
+        detail: "EAST held steady-state H-mode plasma for 1,066 s (Jan 2025). France's WEST then reached 1,337 s (Feb 2025) and 2,322 s with a record 4.6 GJ injected at ~40M °C (Dec 10 2026). Energy Singularity's privately built HH70 reported 11,339 s at ~10M °C and then 19,835 s (Dec 2026). KSTAR holds 48 s at 100M °C; W7-X set a world-record triple product for >30 s durations (May 2025).",
+        caveat: "Duration alone is not fusion performance: WEST used 2 MW of heating and stopped at its cooling limit, and HH70's longest shot ran at only 18.7 kA. HH70's figures are company-reported and not peer-reviewed. No long-pulse device has combined duration, density and temperature at power-plant levels."
       },
       {
         signal: "China mounts a state-backed fusion scale-up",
         date: "2025-2026",
         significance: "high",
-        detail: "Beyond EAST, China is building BEST (burning-plasma tokamak; campus delivered Oct 2026 with main-machine nested assembly >50% complete; construction-complete target end-2027, D-T electricity demo 'around 2030'), tested CRAFT-class prototype magnets incl. a 582-tonne TF coil (Jun 2026), created a CNNC-led state fusion company (CFEC, ~$2.1B registered capital, Jul 2025) which signed an MoC with ITER (Sep 2026), and is seeding private players: Startorus Fusion raised RMB 880M (Aug 2026), NovaFusionX ~$100–180M (2026) targeting first plasma end-2026, Energy Singularity's HTS HH70 reportedly sustained 1,337s. Analysts cite a ~$6.5B national buildout, reportedly ~3x US public spend.",
-        caveat: "Nearly all results are state/company-reported. BEST's 2027 milestone has quietly been reworded from 'first plasma' to 'construction complete'. Private-round sizes are reported inconsistently (NovaFusionX). Spending scale doesn't guarantee net energy or commercialization, and CNNC's own commercial target is ~2050."
+        detail: "Beyond EAST, China is building BEST (burning-plasma tokamak; campus delivered Oct 2026 with main-machine nested assembly >50% complete; construction-complete target end-2027, D-T electricity demo 'around 2030'), tested CRAFT-class prototype magnets incl. a 582-tonne TF coil (Jun 2026), created a CNNC-led state fusion company (CFEC, ~$2.1B registered capital, Jul 2025) which signed an MoC with ITER (Sep 2026), and is seeding private players: Startorus Fusion raised RMB 880M (Aug 2026), NovaFusionX ~$100–180M (2026) targeting first plasma end-2026, Energy Singularity's HTS HH70 reportedly sustained 19,835s (Dec 2026). Analysts cite a ~$6.5B national buildout, reportedly ~3x US public spend.",
+        caveat: "Nearly all results are state/company-reported. BEST's 2027 milestone has quietly been reworded from 'first plasma' to 'construction complete'. Private-round sizes are reported inconsistently (NovaFusionX). HH70's long pulses are at low current. Spending scale doesn't guarantee net energy or commercialization, and CNNC's own commercial target is ~2050."
       },
       {
         signal: "JT-60SA first plasma",
@@ -1034,14 +1061,14 @@ const FUSION_DATA = {
         signal: "Some fusion firms restructure or hedge as revenue slips",
         date: "2025-2026",
         significance: "medium",
-        detail: "Several companies are adjusting business models as fusion revenue stays distant: General Fusion pushed breakeven from 2026 to 2028 and listed via SPAC with only ~$150M cash (Jul 2026), then registered >100M shares for resale; Zap Energy announced a partial pivot to also develop small-scale fission (Apr 2026) and has since hired fission leadership; First Light Fusion abandoned its own power plant to license amplifier tech and its 2026 wins are defence/space contracts; Marvel Fusion spun up a laser-systems venture (Caelora); TAE's path runs through a TMTG stock merger that has slipped twice, faces a Dec 18 2026 termination date, and whose acquirer now trades at ~$1.8B market cap vs the $6B headline. Helion and CFS accepted US Commerce equity-for-grant LOIs.",
+        detail: "Several companies are adjusting business models as fusion revenue stays distant: General Fusion pushed breakeven from 2026 to 2028 and listed via SPAC with only ~$150M cash (Jul 2026), then registered >100M shares for resale; Zap Energy announced a partial pivot to also develop small-scale fission (Apr 2026) and has since hired fission leadership; First Light Fusion abandoned its own power plant to license amplifier tech and its 2026 wins are defence/space contracts; Marvel Fusion spun up a laser-systems venture (Caelora); TAE went public through a TMTG stock merger that slipped twice before closing on Dec 16 2026, with the acquirer worth ~$1.8B in Oct against a $6B headline. Helion and CFS accepted US Commerce equity-for-grant LOIs.",
         caveat: "Pragmatic pivots and public listings can extend runway and de-risk. Licensing and dual fission/fusion strategies may still advance the underlying technology even if the original plan changes. Government equity stakes are small (~1%) and non-voting."
       },
       {
         signal: "Flagship private timelines quietly soften",
         date: "H2 2026",
         significance: "high",
-        detail: "The three most-cited private milestones all moved in H2 2026 without formal announcements: Helion removed 'net electricity' as Polaris's goal and reworded Orion's 2028 promise from 'produce electricity' to 'initial operations', with full 50 MW power now 2029–30 (Axios, Sep); CFS's 'all 18 TF magnets by end of summer' target moved to end-2026 (8 of 18 at end-Sep) and SPARC first plasma is 2027, not 2026; Type One's Infinity One groundbreaking slipped from late 2026 to H1 2027; Marvel's ATLAS laser opening slipped 2026 → 2027; Tokamak Energy's ST80-HTS 2026 target went unmentioned all year; TAE's Da Vinci still has no site. FIA's own 2026 survey shows fewer companies expecting first commercial electricity in 2031–35 and more in 2041–45 than a year earlier.",
+        detail: "The three most-cited private milestones all moved in H2 2026 without formal announcements: Helion removed 'net electricity' as Polaris's goal and reworded Orion's 2028 promise from 'produce electricity' to 'initial operations', with full 50 MW power now 2029–30 (Axios, Sep); CFS's 'all 18 TF magnets by end of summer' target moved to end-2026 (8 of 18 at end-Sep) and SPARC first plasma is 2027, not 2026; Type One's Infinity One groundbreaking slipped from late 2026 to H1 2027; Marvel's ATLAS laser opening slipped 2026 → 2027; Tokamak Energy's ST80-HTS 2026 target went unmentioned all year; TAE's Da Vinci still had no announced site at year-end; JT-60SA's restart moved from end-2026 to early 2027. FIA's own 2026 survey shows fewer companies expecting first commercial electricity in 2031–35 and more in 2041–45 than a year earlier.",
         caveat: "Slips of months to a year on first-of-a-kind hardware are normal and none of these firms has abandoned its programme; several raised large rounds in the same period. But the pattern — softened wording rather than announced re-baselines — is the one the dashboard's historical-accuracy score warns about."
       },
       {
@@ -1062,8 +1089,8 @@ const FUSION_DATA = {
         signal: "Regulatory uncertainty",
         date: "Ongoing",
         significance: "medium",
-        detail: "If fusion is regulated like fission, it could add billions in cost and decades in licensing. Regulatory frameworks are still being developed in most countries. The US NRC's fusion rule (10 CFR Part 30 byproduct-material framework) was proposed Feb 2026 but no final rule had issued by Oct 2026 (target was 'Fall 2026'; statutory deadline end-2027); the EU Fusion Strategy due Q1 2026 is still unpublished; the UK's fusion National Policy Statement EN-8 is not yet designated.",
-        caveat: "The UK framework remains fusion-favourable. US Agreement States are moving ahead of the NRC — Tennessee issued the first fusion-specific licence (Type One, Aug 2026) and Washington State licensed Helion's Orion (Jun 2026). Japan adopted staged safety regulation in its Jul 2026 roadmap; Italy's new nuclear law names fusion."
+        detail: "If fusion is regulated like fission, it could add billions in cost and decades in licensing. Regulatory frameworks are still being developed in most countries. The US NRC's fusion rule (10 CFR Part 30 byproduct-material framework) was proposed Feb 2026 but no final rule was found by Dec 2026 (target was 'Fall 2026'; statutory deadline end-2027); the EU's Dec 2026 strategy only commits to propose fusion rules before 2030; the UK's fusion National Policy Statement EN-8 is not yet designated.",
+        caveat: "The UK framework remains fusion-favourable. US Agreement States are moving ahead of the NRC — Tennessee issued the first fusion-specific licence (Type One, Aug 2026) and Washington State licensed Helion's Orion (Jun 2026). Japan adopted staged safety regulation in its Jul 2026 roadmap and separated fusion from fission rules in its Dec 2026 Promotion Act; Italy's new nuclear law names fusion."
       }
     ]
   },
@@ -1247,12 +1274,13 @@ const FUSION_DATA = {
     privateSector: {
       headline: "$13.3B+",
       companyCount: "56",
-      total: "$14.24B total to date across 56 companies — $13.26B private + $0.98B public (FIA Global Fusion Industry Report, Jul 13 2026); a record $4.48B raised in the prior 12 months (+69% vs 2025). Post-report rounds: CFS ~$1B (Jul), Helion Series G top-up to $500M (Sep), Type One $200M (Oct), Kyoto Fusioneering ¥25.7B (~$162M, Aug), Startorus RMB 880M (Aug), NovaFusionX ~$100–180M (Sep)",
+      total: "$14.24B total to date across 56 companies — $13.26B private + $0.98B public (FIA Global Fusion Industry Report, Jul 13 2026); a record $4.48B raised in the prior 12 months (+69% vs 2025). Post-report rounds: CFS ~$1B (Jul), Helion Series G top-up to $500M (Sep), Type One $200M (Oct), Kyoto Fusioneering ¥25.7B (~$162M, Aug), Startorus RMB 880M (Aug), NovaFusionX ~$100–180M (Sep), SHINE $317M incl. $130M debt (Dec), Blue Laser Fusion $34M (Oct), Marathon Fusion $25M (Dec)",
       trend: "Exponential growth since 2020; 2026 is a record year. Five companies have each raised >$1B (all US). Capital is concentrating: CFS, Helion, Proxima and Pacific Fusion account for most of the 2025–26 total",
       topCompanies: [
         { name: "CFS", amount: "~$4B (incl. ~$1B Jul 2026)" },
         { name: "Helion Energy", amount: "~$1.55B raised ($500M Series G, $15.5B valuation); ~$3.2B incl. milestone commitments" },
-        { name: "TAE Technologies", amount: "$1.3B+ (plus TMTG stock merger, pending; acquirer market cap ~$1.8B)" },
+        { name: "TAE Technologies", amount: "$1.3B+ (plus TMTG stock merger, closed Dec 16 2026)" },
+        { name: "SHINE", amount: "$1.3B+ (company figure; incl. $187M equity + $130M debt Dec 2026; near-term business is medical isotopes)" },
         { name: "Pacific Fusion", amount: "$900M Series A (milestone-released)" },
         { name: "Proxima Fusion", amount: ">€650M incl. grants (€411M round Jul 2026 at €2.4B valuation)" },
         { name: "Inertia Enterprises", amount: "$450M (Feb 2026)" },
@@ -1277,14 +1305,14 @@ const FUSION_DATA = {
       {
         country: "USA",
         program: "Bold Decadal Vision / DOE Milestone Program / FIRE Collaboratives / new Office of Fusion",
-        amount: "Fusion Energy Sciences ~$806M enacted (FY2026, ~21% to ITER); FY2027 request $755.3M (down $50M) — NOT enacted: running on a continuing resolution at FY2026 levels through Dec 11 2026; Milestone Program authorized $415M through FY2027 but only ~$98M appropriated; bipartisan 'American Leadership in Fusion Act' (Sep 2026) would authorise $10B but is not law",
-        status: "Active; DOE Office of Fusion established (no director publicly named); Fusion S&T Roadmap re-issued Jun 2026 (mid-2030s pilot target, no funding attached); Milestone Program paid out to Xcimer (up to $30.5M) and approved Zap capacitor milestones (Oct); Genesis Mission Phase II funds a CFS-led SPARC digital twin; Commerce CHIPS R&D LOIs up to $389M (Helion $175M, CFS $85M) for equity; NRC fusion rule still proposed, not final"
+        amount: "Fusion Energy Sciences ~$806M enacted (FY2026, ~21% to ITER); FY2027 request $755.3M (down $50M) — NOT enacted: running on a second continuing resolution at FY2026 levels through Mar 19 2027 (House committee bill: $800M); Milestone Program authorized $415M through FY2027 but only ~$98M appropriated; bipartisan 'American Leadership in Fusion Act' (Sep 2026) would authorise $10B but is not law",
+        status: "Active; DOE Office of Fusion established (no director publicly named); Fusion S&T Roadmap re-issued Jun 2026 (mid-2030s pilot target, no funding attached); Milestone Program paid out to Xcimer (up to $30.5M) and approved Zap capacitor (Oct) and plasma (Dec) milestones, and certified Realta's >2 keV mirror result ($1.25M, Dec); Genesis Mission Phase II funds a CFS-led SPARC digital twin; Commerce CHIPS R&D LOIs up to $389M (Helion $175M, CFS $85M) for equity; NRC fusion rule still proposed, not final"
       },
       {
         country: "UK",
         program: "STEP Program + Fusion Strategy",
         amount: "£2.5B committed for STEP + £45M Sunrise AI supercomputer + £650M+ fusion R&D; £220M LIBRTI tritium-breeding programme (CFS first international partner, Jul 2026)",
-        status: "Active; new UK Fusion Energy Strategy published Apr 2026; draft fusion National Policy Statement EN-8 before Parliament (designation deadline Nov 30 2026); Dennis Whyte appointed UKAEA CEO (Aug 2026); STEP construction start ~2030, operations targeted 2040"
+        status: "Active; new UK Fusion Energy Strategy published Apr 2026; draft fusion National Policy Statement EN-8 before Parliament (designation deadline was Nov 30 2026; no confirmation found); STEP partner tender up to £115M opened Nov 2026; Dennis Whyte appointed UKAEA CEO (Aug 2026); STEP construction start ~2030, operations targeted 2040"
       },
       {
         country: "Germany",
@@ -1302,19 +1330,19 @@ const FUSION_DATA = {
         country: "EU",
         program: "Euratom/EUROfusion DEMO; IFMIF-DONES",
         amount: "~€5.6B (2021-2025 framework period incl. ITER contribution); successor programme under negotiation; IFMIF-DONES €202M construction (EU 25% / Spain 55%)",
-        status: "Active; EU Fusion Strategy promised for Q1 2026 still unpublished (Oct 2026); IFMIF-DONES building permit granted Jun 2026, first procurement arrangements signed Oct 2026, main building substantially complete by 2029; EU-DEMO in pre-conceptual design targeting 2050s"
+        status: "Active; first EU Fusion Strategy published Dec 2 2026: €150M public-private partnership to 2027, €40M EIC Fusion Challenge, two pilot facilities for the early 2030s to be financed by Member States and industry; France released its own 2026–2035 strategy (Nov); IFMIF-DONES building permit granted Jun 2026, first procurement arrangements signed Oct 2026, main building substantially complete by 2029; EU-DEMO in pre-conceptual design targeting 2050s"
       },
       {
         country: "Japan",
         program: "JT-60SA, Broader Approach, Public-Private Fusion Investment Roadmap, METI demonstration programme",
         amount: "$2B+ (including JT-60SA); roadmap targets ~¥3.1 trillion public+private investment through FY2040 (Jul 2026); ~¥60B METI power-demonstration subsidy to Feb 2029 (Sep 2026)",
-        status: "Active; JT-60SA integrated commissioning restarted May 2026, ~6-month plasma campaign still expected from end-2026; METI conditionally selected EX-Fusion, Helical Fusion, LINEA Innovation and Starlight Engine (formal grants pending); QST JA DEMO prototype target 2038"
+        status: "Active; Fusion Energy Promotion Act passed Dec 11 2026; JT-60SA integrated commissioning restarted May 2026, next campaign now early 2027; METI conditionally selected EX-Fusion, Helical Fusion, LINEA Innovation and Starlight Engine (Helical Fusion confirmed Nov 2026, up to ¥19.2B); QST JA DEMO prototype target 2038"
       },
       {
         country: "South Korea",
         program: "KSTAR, Korean Innovative Fusion Reactor / K-Moonshot (supersedes K-DEMO naming)",
-        amount: "$1B+ (estimated); Naju fusion facility KRW 1.2T planned 2027–36; innovative reactor conceptual design KRW 2.1B from 2026",
-        status: "Active; KSTAR full-tungsten wall, ≥102s plasma (Jun 2026), 300s target unmet; KFE reorganised Aug 2026; 5th Basic Plan (2027–31) in preparation; EnableFusion raised KRW 45B Series A (Sep 2026)"
+        amount: "$1B+ (estimated); KRW 1.48T fusion programme cleared for 2027–36 (Nov 2026), incl. Naju facility; innovative reactor conceptual design KRW 2.1B from 2026",
+        status: "Active; KSTAR full-tungsten wall, ≥102s plasma (Jun 2026), no 300s result reported by Dec 2026; KFE reorganised Aug 2026; 5th Basic Plan (2027–31) in preparation; EnableFusion raised KRW 45B Series A (Sep 2026)"
       },
       {
         country: "Singapore",
@@ -1343,7 +1371,7 @@ const FUSION_DATA = {
           score: 9, maxScore: 10,
           status: "Near target",
           detail: "The fusion triple product (temperature \u00d7 density \u00d7 confinement time) has improved ~10,000\u00d7 since 1970. JET reached ~40% of the ignition threshold. Multiple devices now operate in the reactor-relevant regime for individual parameters.",
-          evidence: "JET achieved Q=0.67 (1997). KSTAR held 100M°C for 48 seconds. EAST sustained H-mode plasma for 1,066 seconds (Jan 2025). W7-X set world record triple product for >30s durations (May 2025).",
+          evidence: "JET achieved Q=0.67 (1997). KSTAR held 100M°C for 48 seconds. EAST sustained H-mode plasma for 1,066 seconds (Jan 2025). WEST held 2,322 seconds at ~40M°C (Dec 2026). W7-X set world record triple product for >30s durations (May 2025).",
           gap: "Achieving all three parameters simultaneously at reactor scale, in sustained steady-state, remains to be demonstrated in a single device."
         },
         {
@@ -1557,8 +1585,8 @@ const FUSION_DATA = {
           score: 5, maxScore: 10,
           status: "Developing",
           detail: "Regulatory frameworks are being developed in key jurisdictions. The UK has classified fusion as non-nuclear (more favorable). The US NRC is developing a fusion-specific framework. Speed of licensing will significantly affect deployment timelines.",
-          evidence: "UK: fusion regulated under existing environment/health frameworks, not nuclear; planning NPS EN-8 in Parliamentary scrutiny (2026). US: NRC Part 30 (byproduct material) rule proposed Feb 2026; first state-level fusion licences issued in Tennessee (Type One, Aug 2026) and Washington (Helion Orion, Jun 2026). Japan: staged safety regulation adopted in Jul 2026 roadmap. Canada developing position.",
-          gap: "US NRC final rule not complete (missed its 'Fall 2026' target so far). First-of-a-kind licensing could take 3\u20135+ years even under favorable rules. Environmental impact assessments, public hearings, and construction permits add time. International harmonization is lacking; the EU strategy is overdue."
+          evidence: "UK: fusion regulated under existing environment/health frameworks, not nuclear; planning NPS EN-8 in Parliamentary scrutiny (2026). US: NRC Part 30 (byproduct material) rule proposed Feb 2026; first state-level fusion licences issued in Tennessee (Type One, Aug 2026) and Washington (Helion Orion, Jun 2026). Japan: Fusion Energy Promotion Act passed Dec 2026. Canada developing position.",
+          gap: "US NRC final rule not complete (missed its 'Fall 2026' target so far). First-of-a-kind licensing could take 3\u20135+ years even under favorable rules. Environmental impact assessments, public hearings, and construction permits add time. International harmonization is lacking; the EU plans to propose fusion rules only before 2030."
         },
         {
           name: "Supply Chain & Industrial Readiness",
