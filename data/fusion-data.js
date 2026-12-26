@@ -30,7 +30,8 @@ const FUSION_DATA = {
         "ITER installed its seventh of nine sector modules (Nov 25–26), still ~6 months ahead of Baseline 2024; the last two are targeted for spring 2027. First plasma remains 2034",
         "Policy: the EU published its first fusion strategy (Dec 2; €150M partnership to 2027, two pilot facilities that Member States and industry would have to finance); Japan passed a Fusion Energy Promotion Act (Dec 11); South Korea cleared a KRW 1.48T programme for 2027–36. US funding is on another stopgap to Mar 19 2027 and the NRC rule is still not final",
         "Companies: TAE and Trump Media closed their merger (Dec 16) with no Da Vinci site named; SHINE raised $317M ($187M equity, $130M debt); Zap met two DOE plasma milestones (2.4 GPa in FuZE-3); Pacific Fusion got a New Mexico tritium licence; Inertia's Thunderwall laser passed design review, with completion targeted for 2029",
-        "Still unreported: CFS's end-2026 target for all 18 SPARC magnets, KSTAR's 300-second goal, Wendelstein 7-X's autumn campaign results and completion of Marvel's ATLAS building. JT-60SA's restart has moved to early 2027"
+        "Still unreported: CFS's end-2026 target for all 18 SPARC magnets, KSTAR's 300-second goal, Wendelstein 7-X's autumn campaign results and completion of Marvel's ATLAS building. JT-60SA's restart has moved to early 2027",
+        "New risk signal: China's export licensing covers yttrium and gadolinium, the usual rare earths in high-temperature superconducting magnet tape. Fusion needs only small amounts, but Japan, home to CFS's tape supplier Fujikura, is reported to be running short of yttrium"
       ]
     },
     {
@@ -181,6 +182,7 @@ const FUSION_DATA = {
         "Tritium self-sufficiency rests on a modeled ARC TBR of 1.08 - a thin ~8% margin; SPARC itself does not breed, and no device has yet bred and recovered tritium in a closed loop or demonstrated online extraction from flowing FLiBe",
         "ARC magnet lifetime depends on neutron damage from the salt blanket - an unresolved durability question per CFS's own papers",
         "TF magnet installation slipped from 'end of summer' to 'end of 2026' (8 of 18 at end-Sep 2026) — a normal first-of-a-kind delay, but first plasma has already moved 2025 → 2026 → 2027, so further months matter",
+        "ARC's magnet tape depends on rare earths under Chinese export licensing, and its ~10,000 km order is with a supplier in Japan, where yttrium is reported short; no impact on CFS has been reported",
         "~$4B raised is still short of a full ARC build; Jul 2026 round covers site prep only",
         "Net electricity generation has not been demonstrated by any fusion device"
       ],
@@ -868,7 +870,7 @@ const FUSION_DATA = {
       detail: "CFS demonstrated a 20T large-bore HTS magnet in 2021 - a landmark achievement. Tokamak Energy's Demo4 full-HTS system completed a 14-month campaign at 13.7 T peak (Sep 2026). SPARC's 18 TF coils are being installed (8 of 18 by Sep 2026). Manufacturing scale-up and cost reduction are the remaining challenges; the first industrial-scale tape orders and factories were announced in 2026.",
       confidence: 76,
       validatedBy: ["CFS 20T magnet demo (2021)", "Tokamak Energy Demo4: 13.7 T peak, ~10,000 h energised, >90 joints (2026)", "China ASIPP HTS central solenoid tested to 60 kA (Jun 2026)", "Various industrial HTS demonstrations"],
-      remainingGaps: ["Full toroidal magnet set not yet operated in a fusion device (SPARC installation targeted for end-2026; no completion reported as of Dec 26 2026)", "Radiation effects on HTS in fusion neutron environment", "Cost of REBCO tape at volume production — supply concentrated in a few Asian producers; CFS's 10,000 km Fujikura order and Proxima's planned €140M plant are the first scale-up moves", "Joint and quench management in full-scale systems"]
+      remainingGaps: ["Full toroidal magnet set not yet operated in a fusion device (SPARC installation targeted for end-2026; no completion reported as of Dec 26 2026)", "Radiation effects on HTS in fusion neutron environment", "Cost of REBCO tape at volume production — supply concentrated in a few Asian producers; CFS's 10,000 km Fujikura order and Proxima's planned €140M plant are the first scale-up moves", "Rare-earth access: yttrium and gadolinium for REBCO are under Chinese export licensing (since Apr 2025)", "Joint and quench management in full-scale systems"]
     },
     {
       id: "tritium_breeding",
@@ -1070,6 +1072,13 @@ const FUSION_DATA = {
         significance: "high",
         detail: "The three most-cited private milestones all moved in H2 2026 without formal announcements: Helion removed 'net electricity' as Polaris's goal and reworded Orion's 2028 promise from 'produce electricity' to 'initial operations', with full 50 MW power now 2029–30 (Axios, Sep); CFS's 'all 18 TF magnets by end of summer' target moved to end-2026 (8 of 18 at end-Sep) and SPARC first plasma is 2027, not 2026; Type One's Infinity One groundbreaking slipped from late 2026 to H1 2027; Marvel's ATLAS laser opening slipped 2026 → 2027; Tokamak Energy's ST80-HTS 2026 target went unmentioned all year; TAE's Da Vinci still had no announced site at year-end; JT-60SA's restart moved from end-2026 to early 2027. FIA's own 2026 survey shows fewer companies expecting first commercial electricity in 2031–35 and more in 2041–45 than a year earlier.",
         caveat: "Slips of months to a year on first-of-a-kind hardware are normal and none of these firms has abandoned its programme; several raised large rounds in the same period. But the pattern — softened wording rather than announced re-baselines — is the one the dashboard's historical-accuracy score warns about."
+      },
+      {
+        signal: "Rare-earth export controls reach fusion magnet tape",
+        date: "April 2025 – ongoing",
+        significance: "medium",
+        detail: "High-temperature superconducting (REBCO) tape usually contains yttrium or gadolinium. China has required export licences for both since April 2025, and that rule was never suspended. A separate October 2025 package, which includes europium, is paused only until Jan 10 2027. Yttrium oxide was about $1,150/kg outside China against about $9/kg inside in autumn 2026 (Argus), and China reportedly shipped 4 t to Japan in Sep 2026 versus 51 t a year earlier. CFS's ~10,000 km ARC tape order is with Japan's Fujikura; Tokamak Energy, Type One and Proxima also rely on REBCO.",
+        caveat: "Quantities are small: an industry report (SCSP, 2025) estimates ~100 kg of yttrium per plant and rates the supply risk low-medium, so access matters far more than price. No tape or magnet maker has been found reporting a rare-earth stoppage as of Dec 26 2026, and supplier stockpiles are not public. ITER (niobium-based main magnets), Helion, Zap and laser-fusion designs do not depend on REBCO. Trade and price figures come from secondary sources."
       },
       {
         signal: "Renewables + storage costs falling rapidly",
@@ -1594,7 +1603,7 @@ const FUSION_DATA = {
           status: "Immature",
           detail: "A fusion industry requires specialized supply chains: REBCO superconducting tape, enriched lithium-6, tritium-compatible materials, large vacuum vessels, remote handling robotics, and specialized construction capabilities.",
           evidence: "REBCO tape production is scaling (driven partly by fusion demand): CFS ordered ~10,000 km from Fujikura (Sep 2026), Proxima plans a \u20ac140M tape plant, Tokamak Energy/Furukawa are studying UK capacity. FIA supply-chain report: supplier spending +24% in 2025. Li-6 startups appeared in 2026 (Molten Salt Solutions, Marathon Fusion, Licube). Vacuum vessel fabrication demonstrated for ITER. Nuclear-qualified materials and welding exist from fission industry.",
-          gap: "REBCO production must scale ~10\u2013100\u00d7 for a fleet of fusion plants and remains concentrated in a few Asian producers. Lithium-6 enrichment capacity is very limited (new ventures are seed-stage). Tritium supply for startup is constrained (~25 kg globally); no new CANDU supply agreements in 2026. Specialized component manufacturers are few."
+          gap: "REBCO production must scale ~10\u2013100\u00d7 for a fleet of fusion plants and remains concentrated in a few Asian producers. Its yttrium and gadolinium are under Chinese export licensing, though the amounts needed are small. Lithium-6 enrichment capacity is very limited (new ventures are seed-stage). Tritium supply for startup is constrained (~25 kg globally); no new CANDU supply agreements in 2026. Specialized component manufacturers are few."
         },
         {
           name: "Workforce & Expertise",
